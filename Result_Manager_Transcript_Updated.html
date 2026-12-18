@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174c35">
+<title>ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয় | ফলাফল ব্যবস্থাপনা</title>
+<style>
+:root{--green:#174c35;--green2:#23734c;--bg:#f3f6f4;--ink:#18251e;--muted:#69766e;--line:#dce5df;--white:#fff;--red:#b42318;--amber:#a15c00}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif}
+header{background:var(--white);border-bottom:1px solid var(--line);padding:15px 18px;display:flex;align-items:center;gap:13px;box-shadow:0 2px 10px #102b1a08}
+.logo{width:48px;height:48px;border-radius:14px;background:#e8f2ec;display:grid;place-items:center;color:var(--green);flex:none}
+.logo svg{width:30px;height:30px}header h1{font-size:clamp(18px,4vw,24px);margin:0;color:var(--green);font-weight:800}header p{font-size:12px;color:var(--muted);margin:3px 0 0}
+main{max-width:1100px;margin:auto;padding:20px 15px 105px}.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:4px 0 17px;flex-wrap:wrap}.bar h2{font-size:20px;margin:0}.btn{border:0;border-radius:10px;padding:10px 14px;background:var(--green2);color:white;font:600 14px inherit;cursor:pointer}.btn.light{background:#e9f1ec;color:var(--green)}.btn.red{background:#fff0ef;color:var(--red)}.btn:disabled{opacity:.45}.btn{transition:transform .12s ease,box-shadow .12s ease;box-shadow:0 2px 5px #173c2a12}.btn:active{transform:translateY(1px)}.btn.light{border:1px solid #d6e4da}.printbox{max-width:960px}.printbox iframe{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:13px}.card,.panel{background:white;border:1px solid var(--line);border-radius:15px;padding:16px;box-shadow:0 3px 12px #193c2508}.card h3{font-size:17px;margin:0 0 7px}.muted{font-size:13px;color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
+.fab{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border:0;border-radius:50%;background:var(--green2);color:#fff;font-size:34px;line-height:1;box-shadow:0 6px 20px #173c2a40;cursor:pointer}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}input,select{width:100%;border:1px solid #cbd8cf;border-radius:9px;padding:10px 11px;background:#fff;color:var(--ink);font:inherit;min-width:0}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.hidden{display:none!important}.notice{padding:10px 12px;background:#f1f6f2;border-radius:9px;color:#385443;font-size:13px;margin:10px 0}.warnbox{padding:10px 12px;background:#fff6e0;border:1px solid #f0d58a;border-radius:9px;color:#7a5200;font-size:13px;margin:10px 0}
+.sub-card{border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin:9px 0;background:#fbfdfb;position:relative}
+.sub-top{display:grid;grid-template-columns:30px minmax(150px,1.6fr) 84px 84px auto;gap:8px;align-items:center}
+.sub-right-wrap{display:flex;justify-content:flex-end;margin-top:8px}
+.sub-parts{width:100%;max-width:380px;padding:7px 9px;border:1px solid #d5e5db;border-right:4px solid var(--green2);border-radius:10px;background:#f4f9f6;display:grid;gap:5px}
+.sub-parts-title{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px;font-weight:700;color:var(--green)}
+.part-row{display:grid;grid-template-columns:minmax(115px,1.2fr) 84px 84px 30px;gap:6px;align-items:center;font-size:12px}
+.part-head{display:grid;grid-template-columns:minmax(115px,1.2fr) 84px 84px 30px;gap:6px;font-size:11px;color:var(--muted);font-weight:700}
+.field-tag{font-size:10.5px;color:var(--muted);font-weight:600;display:block;margin-bottom:2px}
+.dots-wrap{position:relative;display:inline-block}
+.dots-btn{border:1px solid var(--line);background:#f7faf8;color:var(--green);border-radius:8px;padding:6px 10px;cursor:pointer;font-size:15px;font-weight:800;line-height:1}
+.dots-menu{position:absolute;right:0;top:calc(100% + 4px);min-width:155px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px #102b1a24;padding:5px;z-index:25;display:none}
+.dots-menu.open{display:block}
+.dots-item{width:100%;border:0;background:transparent;color:var(--ink);text-align:left;padding:8px 10px;border-radius:7px;font:600 12.5px inherit;cursor:pointer;display:flex;align-items:center;gap:6px}
+.dots-item:hover{background:#eef5f0}
+.dots-item.del{color:var(--red)}
+.dots-item.del:hover{background:#fff0ef}
+.subject-no{font-size:13px;color:var(--muted);font-weight:700;text-align:center}.iconbtn{border:1px solid var(--line);background:#f7faf8;color:var(--green);border-radius:8px;padding:6px 8px;cursor:pointer;font-size:12px}.iconbtn.del{color:var(--red)}
+.progress{height:7px;background:#e8eee9;border-radius:9px;overflow:hidden;margin:8px 0}.progress span{display:block;height:100%;background:#29945e}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px;white-space:nowrap}th,td{border:1px solid #dce5df;padding:8px;text-align:left}th{background:#edf4ef}.tablewrap{overflow:auto}
+.status{font-weight:700;border-radius:20px;padding:4px 8px;font-size:12px}.complete{background:#e6f5eb;color:#17643a}.incomplete{background:#fff3d9;color:#8a5700}.fail{background:#ffebeb;color:#b42318}
+#toast{position:fixed;bottom:95px;left:50%;transform:translateX(-50%);background:#18251e;color:#fff;border-radius:9px;padding:10px 14px;display:none;z-index:10}
+@media(max-width:680px){
+.row,.row3{grid-template-columns:1fr}
+.sub-top{grid-template-columns:24px 1fr auto;gap:6px}
+.sub-top .mark-col{grid-column:2 / -1}
+.sub-top .marks-pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;grid-column:1 / -1}
+.sub-top .actions-col{grid-column:1 / -1;justify-content:flex-end;padding-top:4px!important}
+.sub-right-wrap{justify-content:stretch}
+.sub-parts{max-width:100%;border-right:1px solid #d5e5db;border-left:4px solid var(--green2)}
+.part-head{display:none}
+.part-row{grid-template-columns:1fr 1fr 1fr auto;gap:5px}
+.iconbtn{padding:6px 7px}.logo{width:43px;height:43px}
+}
+@page{size:landscape;margin:12mm}@media print{header,.no-print,.fab{display:none!important}.screen-only{display:none!important}body{background:white}main{padding:0;max-width:none}.panel{border:0;box-shadow:none;padding:0}#previewbody h2{margin:0 0 5px}#previewbody h3{margin:4px 0 10px}table{font-size:10px;white-space:normal}th,td{padding:5px}}
+.modal{position:fixed;inset:0;background:#102b1a88;display:grid;place-items:center;padding:14px;z-index:30}.modalbox{background:#fff;border-radius:15px;max-width:720px;width:100%;max-height:86vh;overflow:auto;padding:18px;box-shadow:0 12px 40px #0003}.modalbox h3{margin-top:0;color:var(--green)}.modalbox pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f7f5;padding:10px;border-radius:8px;font:13px inherit}.exportgroup{border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0}.exportgroup h3{font-size:14px;margin:0 0 7px;color:var(--green)}
+.exportgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}
+.exportgroup{padding:10px;margin:8px 0}.exportgroup .actions{gap:6px;margin-top:7px}.exportgroup .btn{font-size:12px;padding:8px 10px;border-radius:8px;flex:1;white-space:normal}
+@media(max-width:560px){.modalbox{padding:14px}.exportgrid{grid-template-columns:1fr}.exportgroup .actions .btn{flex:1}.create-tools{display:flex;align-items:center;gap:8px}.create-tools .btn{padding:8px 10px;font-size:12px}}
+
+.view-switch{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.view-switch .btn{min-width:112px}.laptop-entry-table{min-width:850px;border-collapse:separate;border-spacing:0}.laptop-entry-table th,.laptop-entry-table td{text-align:center;vertical-align:middle;border:1px solid #dce5df;padding:8px}.laptop-entry-table td:nth-child(2){text-align:left}.laptop-entry-table input{width:70px;min-width:56px;text-align:center;padding:6px 4px;border-radius:7px}.laptop-entry-table .computed{background:#f5f8f6;font-weight:700}.laptop-entry-table .namecell{min-width:150px;white-space:normal}.laptop-entry-table .rollcell,.laptop-entry-table th.sticky-roll{position:sticky;left:0;z-index:4;background:#edf4ef;font-weight:700;min-width:68px;box-shadow:2px 0 6px #102b1a14}.laptop-entry-table td.rollcell{background:#fff;z-index:3}.laptop-entry-table tr:nth-child(even) td.rollcell{background:#fafdfb}
+.mobile-part-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:8px}
+@media(min-width:900px){main{max-width:1280px}.laptop-entry-table{font-size:12.5px}}
+
+#filebar{display:none;max-width:1050px;margin:10px auto 0;padding:0 15px}
+#filebar .fb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between;border-radius:10px;padding:10px 13px;font-size:14px;border:1px solid;line-height:1.5}
+#filebar .fb.ok{background:#edf8f0;border-color:#bfe3c9;color:#17582f}
+#filebar .fb.warn{background:#fff6e0;border-color:#f0d58a;color:#7a5200}
+#filebar .fb.bad{background:#fdecea;border-color:#f3b8b2;color:#8a1f15}
+#filebar .acts{display:flex;gap:8px;flex-wrap:wrap}
+#filebar .btn{font-size:13px;padding:8px 12px}
+@media print{#filebar{display:none!important}}
+
+.ms-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;padding:10px;background:#f4f7f6;border:1px solid #dce5df;border-radius:10px;margin:10px 0}
+.ms-options label{display:block;font-weight:700;font-size:12px;margin-bottom:5px}
+.ms-options input,.ms-options select{width:100%;min-width:0}
+@media(max-width:650px){.ms-options{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header>
+ <div class="logo" aria-label="বিদ্যালয়ের প্রতীক"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 16 5l12 6.5-12 6.5L4 11.5Z"/><path d="M8 14v8c4.8 3.5 11.2 3.5 16 0v-8M28 12v9"/><path d="M12 16v6m8-6v6"/></svg></div>
+ <div><h1 id="hdrSchool">ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়</h1><p id="hdrSub">ফলাফল ব্যবস্থাপনা</p></div>
+</header>
+<main>
+<section id="home"><div class="bar"><h2>পরীক্ষার ফলাফলসমূহ</h2><button class="btn light" onclick="openSettings()">সেটিংস ও ব্যাকআপ</button></div><div id="projects" class="grid"></div><p id="empty" class="muted">এখনো কোনো পরীক্ষার ফলাফল তৈরি করা হয়নি। নতুন পরীক্ষা তৈরি করতে নিচের ＋ বোতামে চাপ দিন।</p><button class="fab no-print" onclick="newProject()" aria-label="নতুন পরীক্ষা যোগ করুন">＋</button></section>
+
+<section id="create" class="hidden"><div class="bar"><h2>নতুন পরীক্ষা তৈরি</h2><div class="create-tools"><button class="btn light" onclick="home()">ফিরে যান</button></div></div><div class="panel">
+<div class="row3"><div><label>শ্রেণি</label><select id="cls" onchange="defaults()"><option value="6">ষষ্ঠ</option><option value="7">সপ্তম</option><option value="8">অষ্টম</option><option value="9">নবম</option><option value="10">দশম</option></select></div><div><label>বিভাগ (নবম–দশম)</label><select id="grp" onchange="defaults()"><option value="সাধারণ">সাধারণ</option><option value="বিজ্ঞান">বিজ্ঞান</option><option value="মানবিক">মানবিক</option><option value="ব্যবসায় শিক্ষা">ব্যবসায় শিক্ষা</option></select></div><div><label>সেশন / শিক্ষাবর্ষ</label><input id="year" type="text" inputmode="numeric" value="২০২৬" oninput="this.value=bn(en(this.value))"></div></div>
+<div class="row"><div><label>প্রতিষ্ঠানের নাম</label><input id="schoolName" type="text" value="ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়"></div><div><label>পরীক্ষার নাম</label><input id="exam" type="text" value="বার্ষিক পরীক্ষা" placeholder="যেমন: বার্ষিক পরীক্ষা"></div></div>
+<div><label>রেজাল্ট প্রস্তুতকারক শিক্ষকের নাম</label><input id="preparedBy" type="text" placeholder="শিক্ষকের নাম লিখুন"></div>
+<label>শিক্ষার্থীর তথ্য দেওয়ার পদ্ধতি</label><div class="row"><label class="notice" style="display:flex;gap:8px;align-items:center;margin:4px 0"><input type="radio" name="entrymode" value="csv" checked onchange="setEntryMode()" style="width:auto"> সিএসভি ফাইল আপলোড</label><label class="notice" style="display:flex;gap:8px;align-items:center;margin:4px 0"><input type="radio" name="entrymode" value="manual" onchange="setEntryMode()" style="width:auto"> ম্যানুয়াল ইনপুট</label></div>
+<div id="csvbox"><input id="file" type="file" accept=".csv"><p class="muted">সিএসভি ফাইলের প্রথম দুইটি কলামে শিক্ষার্থীর রোল নম্বর ও নাম রাখুন। স্প্রেডশিট থেকে সিএসভি ইউটিএফ-৮ হিসেবে সংরক্ষণ করুন।</p></div><div id="fileinfo" class="muted"></div><div id="manualinfo" class="notice hidden">ম্যানুয়াল ইনপুটে প্রথমে সব শিক্ষার্থীর নাম ও রোল নম্বর যোগ করবেন। এরপর আলাদা ধাপে বিষয়ভিত্তিক নম্বর এন্ট্রি করবেন।</div>
+
+<div class="bar" style="margin-top:20px"><h3 style="margin:0;font-size:17px">বিষয় ও সেকশন বণ্টন</h3></div>
+<div class="notice">সেকশন বা নতুন বিষয় যোগ এবং অন্যান্য পরিবর্তনের জন্য থ্রি-ডট (⋮) মেনু ব্যবহার করুন।</div>
+<div id="subs"></div>
+<div class="actions"><button class="btn" onclick="create()">সংরক্ষণ ও পরবর্তী ধাপ</button></div></div></section>
+
+<section id="studentSetup" class="hidden"><div class="bar"><h2>শিক্ষার্থীর তথ্য যোগ</h2><button class="btn light" onclick="home()">মূল পাতা</button></div><div id="setupinfo" class="panel"></div><div class="panel" style="margin-top:13px"><p class="muted">এখানে শুধু শিক্ষার্থীর নাম ও রোল নম্বর যোগ করুন। এই ধাপে কোনো নম্বর দিতে হবে না। সব শিক্ষার্থীর তথ্য যোগ হলে নিচের বোতামে চাপ দিন।</p><div class="row"><div><label>শিক্ষার্থীর নাম</label><input id="setupname" type="text" autocomplete="off" placeholder="শিক্ষার্থীর নাম"></div><div><label>রোল নম্বর</label><input id="setuproll" type="text" inputmode="numeric" placeholder="রোল নম্বর" oninput="this.value=bn(en(this.value))" onkeydown="if(event.key==='Enter')addSetupStudent()"></div></div><div class="actions"><button class="btn" onclick="addSetupStudent()">শিক্ষার্থী যোগ করুন</button></div><div id="studentlist" style="margin-top:14px"></div><div class="actions"><button class="btn" onclick="finishStudentSetup()">তথ্য সম্পন্ন — নম্বর এন্ট্রিতে যান</button></div></div></section>
+
+<section id="entry" class="hidden"><div class="bar"><h2>নম্বর এন্ট্রি</h2><button class="btn light" onclick="home()">মূল পাতা</button></div><div id="projectinfo" class="panel"></div>
+<div class="panel" style="margin-top:13px">
+<div class="view-switch no-print"><span><b>নম্বর এন্ট্রি দেখার ধরন</b></span><div class="actions" style="margin:0"><button type="button" id="mobileViewBtn" class="btn light" onclick="setEntryView('mobile')">মোবাইল ভিউ</button><button type="button" id="laptopViewBtn" class="btn" onclick="setEntryView('laptop')">ল্যাপটপ ভিউ</button></div></div>
+<div id="mobileEntry" class="hidden"><select id="subject" onchange="subjectChanged()"></select><div id="prog"></div><input id="studentname" type="text"><input id="roll" type="text"><div id="mobilePartsBox"></div><div id="student" class="hidden"></div><button id="save" onclick="saveMark()"></button></div>
+<div id="laptopEntry"><div id="laptopTable" class="tablewrap"></div></div>
+<div class="actions"><button class="btn" onclick="preview(active)">ফলাফল প্রিভিউ</button></div></div></section>
+
+<section id="preview" class="hidden"><div class="bar"><h2>ফলাফল প্রিভিউ</h2><div class="actions" style="margin:0"><button class="btn light no-print" onclick="backToEntryFromPreview()">ব্যাকে যান</button><button class="btn light no-print" id="tabModeBtn" onclick="toggleTabDetail()">অংশসহ দেখুন</button><button class="btn light no-print" onclick="home()">মূল পাতা</button></div></div><div id="previewbody" class="panel"></div><div class="no-print">
+<div class="exportgrid">
+<div class="exportgroup"><h3>বর্তমান রোল অনুযায়ী</h3><div class="actions"><button class="btn" onclick="exportCSV('current')">সিএসভি ডাউনলোড</button><button class="btn light" onclick="printResult('current')">পিডিএফ ট্যাবুলেশন শিট</button></div></div>
+<div class="exportgroup"><h3>মেধাক্রম অনুযায়ী</h3><div class="actions"><button class="btn" onclick="exportCSV('merit')">সিএসভি ডাউনলোড</button><button class="btn light" onclick="printResult('merit')">পিডিএফ ট্যাবুলেশন শিট</button></div></div>
+</div>
+<div class="exportgroup"><h3>মার্কশিট তৈরি</h3><div class="actions"><button class="btn" onclick="openMarksheetModal()">সকলের মার্কশিট একসাথে</button><button class="btn light" onclick="openIndividualMarksheetModal()">ইন্ডিভিজুয়াল মার্কশিট ডাউনলোড করুন</button></div></div>
+</div></section>
+
+<section id="settings" class="hidden"><div class="bar"><h2>সেটিংস ও ব্যাকআপ</h2><button class="btn light" onclick="home()">মূল পাতা</button></div><div class="panel"><h3>মার্কশিটের প্রতিষ্ঠান ও স্বাক্ষর</h3><p class="muted">এখানে দেওয়া লোগো, নাম ও স্বাক্ষর মার্কশিটে স্বয়ংক্রিয়ভাবে যুক্ত হবে। ছবি JPEG/PNG দিন।</p><div class="row"><div><label>স্কুলের লোগো আপলোড</label><input id="brandLogoFile" type="file" accept="image/jpeg,image/png" onchange="saveBrandImage(event,'logo')"><small id="logoStatus" class="muted"></small></div><div><label>স্কুলের নাম</label><input id="brandSchoolName" value="ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়" oninput="saveBrandText()"></div></div><div class="row"><div><label>প্রতিষ্ঠার লেখা</label><input id="brandFounded" value="স্থাপিত — ১৯৭১" oninput="saveBrandText()"></div><div><label>প্রধান শিক্ষকের নাম</label><input id="brandPrincipalName" placeholder="প্রধান শিক্ষকের নাম" oninput="saveBrandText()"></div></div><div class="row"><div><label>প্রধান শিক্ষকের স্বাক্ষর (JPEG/PNG)</label><input id="brandPrincipalSig" type="file" accept="image/jpeg,image/png" onchange="saveBrandImage(event,'principalSig')"><small id="principalSigStatus" class="muted"></small></div><div><label>শ্রেণি শিক্ষকের নাম</label><input id="brandTeacherName" placeholder="শ্রেণি শিক্ষকের নাম" oninput="saveBrandText()"></div></div><div><label>শ্রেণি শিক্ষকের স্বাক্ষর (JPEG/PNG)</label><input id="brandTeacherSig" type="file" accept="image/jpeg,image/png" onchange="saveBrandImage(event,'teacherSig')"><small id="teacherSigStatus" class="muted"></small></div><div class="actions"><button class="btn light" onclick="clearBrandImage('logo')">লোগো সরান</button><button class="btn light" onclick="clearBrandImage('principalSig')">প্রধান শিক্ষকের স্বাক্ষর সরান</button><button class="btn light" onclick="clearBrandImage('teacherSig')">শ্রেণি শিক্ষকের স্বাক্ষর সরান</button></div><p class="notice">ছবি ও নাম এই ব্রাউজারে সংরক্ষিত থাকবে। অন্য ডিভাইসে নিতে হলে ব্যাকআপ রাখুন।</p><hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><h3>ব্যাকআপ ও পুনরুদ্ধার</h3><div class="actions"><button class="btn" onclick="backup()">ব্যাকআপ ডাউনলোড</button><label class="btn light" style="margin:0">ব্যাকআপ পুনরুদ্ধার<input type="file" accept=".json" hidden onchange="restore(event)"></label></div><hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><h3>পরীক্ষা ব্যবস্থাপনা</h3><div id="manage"></div><p class="notice">তথ্য এই ডিভাইসের ব্রাউজারে সংরক্ষিত থাকে। নিয়মিত ব্যাকআপ রাখুন।</p></div></section>
+</main><div id="toast"></div><div id="modalroot"></div>
+
+<script>
+const KEY='dhumghat_school_manager_demo_checked_v1';
+let msDesign='board', msPrincipalName='', msTeacherName='';
+let db=JSON.parse(localStorage.getItem(KEY)||'null')||{"projects":[{"id":"1770000000000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":6,"group":"","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"ষষ্ঠ শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"আরিফুল ইসলাম","optSubjects":[]},{"roll":"2","name":"নুসরাত জাহান","optSubjects":[]},{"roll":"3","name":"তানভীর আহমেদ","optSubjects":[]},{"roll":"4","name":"সাবিনা ইয়াসমিন","optSubjects":[]},{"roll":"5","name":"মেহেদী হাসান","optSubjects":[]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"বাংলা ২য় পত্র","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":43,"2":33,"3":27,"4":24,"5":12}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"ইংরেজি ২য় পত্র","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":43,"2":33,"3":27,"4":24,"5":12}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"বিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"বাংলাদেশ ও বিশ্বপরিচয়","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"কৃষিশিক্ষা","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"cq":21,"prac":21},"2":{"cq":17,"prac":17},"3":{"cq":14,"prac":14},"4":{"cq":11,"prac":11},"5":{"cq":16,"prac":16}}}]},{"id":"1770000001000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":7,"group":"","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"সপ্তম শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"রাফিয়া সুলতানা","optSubjects":[]},{"roll":"2","name":"শাওন মাহমুদ","optSubjects":[]},{"roll":"3","name":"মাহমুদা আক্তার","optSubjects":[]},{"roll":"4","name":"ইমরান হোসেন","optSubjects":[]},{"roll":"5","name":"ফারজানা হক","optSubjects":[]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"বাংলা ২য় পত্র","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":43,"2":33,"3":27,"4":24,"5":12}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"ইংরেজি ২য় পত্র","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":43,"2":33,"3":27,"4":24,"5":12}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"বিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"বাংলাদেশ ও বিশ্বপরিচয়","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"কৃষিশিক্ষা","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"cq":21,"prac":21},"2":{"cq":17,"prac":17},"3":{"cq":14,"prac":14},"4":{"cq":11,"prac":11},"5":{"cq":16,"prac":16}}}]},{"id":"1770000002000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":8,"group":"","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"অষ্টম শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"নাঈমুর রহমান","optSubjects":[]},{"roll":"2","name":"তাসনিম তাবাসসুম","optSubjects":[]},{"roll":"3","name":"সাকিব আল হাসান","optSubjects":[]},{"roll":"4","name":"জান্নাতুল ফেরদৌস","optSubjects":[]},{"roll":"5","name":"রাকিবুল ইসলাম","optSubjects":[]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"বাংলা ২য় পত্র","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":43,"2":33,"3":27,"4":24,"5":12}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"ইংরেজি ২য় পত্র","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":43,"2":33,"3":27,"4":24,"5":12}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"বিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"বাংলাদেশ ও বিশ্বপরিচয়","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":86,"2":66,"3":54,"4":48,"5":24}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"কৃষিশিক্ষা","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"cq":21,"prac":21},"2":{"cq":17,"prac":17},"3":{"cq":14,"prac":14},"4":{"cq":11,"prac":11},"5":{"cq":16,"prac":16}}}]},{"id":"1770000005000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":9,"group":"সাধারণ","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"নবম শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"আফসানা মিম","optSubjects":["কৃষিশিক্ষা"]},{"roll":"2","name":"সাদমান সাকিব","optSubjects":["কৃষিশিক্ষা"]},{"roll":"3","name":"মিথিলা সরকার","optSubjects":["কৃষিশিক্ষা"]},{"roll":"4","name":"রিফাত চৌধুরী","optSubjects":["কৃষিশিক্ষা"]},{"roll":"5","name":"নাদিয়া ইসলাম","optSubjects":["কৃষিশিক্ষা"]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"বাংলা ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":46,"mcq":20}}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"ইংরেজি ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":18,"mcq":7}}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"ভূগোল ও পরিবেশ","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"পৌরনীতি ও নাগরিকতা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"অর্থনীতি","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"কৃষিশিক্ষা","full":100,"pass":33,"optional":true,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"উচ্চতর গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}}]},{"id":"1770000006000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":9,"group":"বিজ্ঞান","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"নবম শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"আরিফুল ইসলাম","optSubjects":["উচ্চতর গণিত"]},{"roll":"2","name":"নুসরাত জাহান","optSubjects":["উচ্চতর গণিত"]},{"roll":"3","name":"তানভীর আহমেদ","optSubjects":["উচ্চতর গণিত"]},{"roll":"4","name":"সাবিনা ইয়াসমিন","optSubjects":["উচ্চতর গণিত"]},{"roll":"5","name":"মেহেদী হাসান","optSubjects":["উচ্চতর গণিত"]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"বাংলা ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":46,"mcq":20}}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"ইংরেজি ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":18,"mcq":7}}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"পদার্থবিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":50,"pass":17},{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":8},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"cq":42,"mcq":21,"prac":21},"2":{"cq":34,"mcq":17,"prac":17},"3":{"cq":28,"mcq":14,"prac":14},"4":{"cq":22,"mcq":11,"prac":11},"5":{"cq":12,"mcq":5,"prac":6}}},{"name":"রসায়ন","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":50,"pass":17},{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":8},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"cq":42,"mcq":21,"prac":21},"2":{"cq":34,"mcq":17,"prac":17},"3":{"cq":28,"mcq":14,"prac":14},"4":{"cq":22,"mcq":11,"prac":11},"5":{"cq":32,"mcq":16,"prac":16}}},{"name":"জীববিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":50,"pass":17},{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":8},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"cq":42,"mcq":21,"prac":21},"2":{"cq":34,"mcq":17,"prac":17},"3":{"cq":28,"mcq":14,"prac":14},"4":{"cq":22,"mcq":11,"prac":11},"5":{"cq":32,"mcq":16,"prac":16}}},{"name":"বাংলাদেশ ও বিশ্বপরিচয়","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":46,"mcq":20}}},{"name":"উচ্চতর গণিত","full":100,"pass":33,"optional":true,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"কৃষিশিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}}]},{"id":"1770000007000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":9,"group":"মানবিক","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"নবম শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"রাফিয়া সুলতানা","optSubjects":["কৃষিশিক্ষা"]},{"roll":"2","name":"শাওন মাহমুদ","optSubjects":["কৃষিশিক্ষা"]},{"roll":"3","name":"মাহমুদা আক্তার","optSubjects":["কৃষিশিক্ষা"]},{"roll":"4","name":"ইমরান হোসেন","optSubjects":["কৃষিশিক্ষা"]},{"roll":"5","name":"ফারজানা হক","optSubjects":["কৃষিশিক্ষা"]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"বাংলা ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":46,"mcq":20}}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"ইংরেজি ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":18,"mcq":7}}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"ভূগোল ও পরিবেশ","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"পৌরনীতি ও নাগরিকতা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"অর্থনীতি","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"বিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"কৃষিশিক্ষা","full":100,"pass":33,"optional":true,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}}]},{"id":"1770000008000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":9,"group":"ব্যবসায় শিক্ষা","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"নবম শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"নাঈমুর রহমান","optSubjects":["কৃষিশিক্ষা"]},{"roll":"2","name":"তাসনিম তাবাসসুম","optSubjects":["কৃষিশিক্ষা"]},{"roll":"3","name":"সাকিব আল হাসান","optSubjects":["কৃষিশিক্ষা"]},{"roll":"4","name":"জান্নাতুল ফেরদৌস","optSubjects":["কৃষিশিক্ষা"]},{"roll":"5","name":"রাকিবুল ইসলাম","optSubjects":["কৃষিশিক্ষা"]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"বাংলা ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":46,"mcq":20}}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"ইংরেজি ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":18,"mcq":7}}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"হিসাববিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":18,"mcq":7}}},{"name":"ফিন্যান্স ও ব্যাংকিং","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"ব্যবসায় উদ্যোগ","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"কৃষিশিক্ষা","full":100,"pass":33,"optional":true,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"উচ্চতর গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}}]},{"id":"1770000009000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":10,"group":"সাধারণ","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"দশম শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"আফসানা মিম","optSubjects":["কৃষিশিক্ষা"]},{"roll":"2","name":"সাদমান সাকিব","optSubjects":["কৃষিশিক্ষা"]},{"roll":"3","name":"মিথিলা সরকার","optSubjects":["কৃষিশিক্ষা"]},{"roll":"4","name":"রিফাত চৌধুরী","optSubjects":["কৃষিশিক্ষা"]},{"roll":"5","name":"নাদিয়া ইসলাম","optSubjects":["কৃষিশিক্ষা"]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"বাংলা ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":46,"mcq":20}}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"ইংরেজি ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":18,"mcq":7}}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"ভূগোল ও পরিবেশ","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"পৌরনীতি ও নাগরিকতা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"অর্থনীতি","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"কৃষিশিক্ষা","full":100,"pass":33,"optional":true,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"উচ্চতর গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}}]},{"id":"1770000010000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":10,"group":"বিজ্ঞান","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"দশম শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"আরিফুল ইসলাম","optSubjects":["উচ্চতর গণিত"]},{"roll":"2","name":"নুসরাত জাহান","optSubjects":["উচ্চতর গণিত"]},{"roll":"3","name":"তানভীর আহমেদ","optSubjects":["উচ্চতর গণিত"]},{"roll":"4","name":"সাবিনা ইয়াসমিন","optSubjects":["উচ্চতর গণিত"]},{"roll":"5","name":"মেহেদী হাসান","optSubjects":["উচ্চতর গণিত"]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"বাংলা ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":46,"mcq":20}}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"ইংরেজি ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":18,"mcq":7}}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"পদার্থবিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":50,"pass":17},{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":8},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"cq":42,"mcq":21,"prac":21},"2":{"cq":34,"mcq":17,"prac":17},"3":{"cq":28,"mcq":14,"prac":14},"4":{"cq":22,"mcq":11,"prac":11},"5":{"cq":12,"mcq":5,"prac":6}}},{"name":"রসায়ন","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":50,"pass":17},{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":8},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"cq":42,"mcq":21,"prac":21},"2":{"cq":34,"mcq":17,"prac":17},"3":{"cq":28,"mcq":14,"prac":14},"4":{"cq":22,"mcq":11,"prac":11},"5":{"cq":32,"mcq":16,"prac":16}}},{"name":"জীববিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":50,"pass":17},{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":8},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"cq":42,"mcq":21,"prac":21},"2":{"cq":34,"mcq":17,"prac":17},"3":{"cq":28,"mcq":14,"prac":14},"4":{"cq":22,"mcq":11,"prac":11},"5":{"cq":32,"mcq":16,"prac":16}}},{"name":"বাংলাদেশ ও বিশ্বপরিচয়","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":46,"mcq":20}}},{"name":"উচ্চতর গণিত","full":100,"pass":33,"optional":true,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"কৃষিশিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}}]},{"id":"1770000011000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":10,"group":"মানবিক","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"দশম শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"রাফিয়া সুলতানা","optSubjects":["কৃষিশিক্ষা"]},{"roll":"2","name":"শাওন মাহমুদ","optSubjects":["কৃষিশিক্ষা"]},{"roll":"3","name":"মাহমুদা আক্তার","optSubjects":["কৃষিশিক্ষা"]},{"roll":"4","name":"ইমরান হোসেন","optSubjects":["কৃষিশিক্ষা"]},{"roll":"5","name":"ফারজানা হক","optSubjects":["কৃষিশিক্ষা"]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"বাংলা ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":46,"mcq":20}}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"ইংরেজি ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":18,"mcq":7}}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"ভূগোল ও পরিবেশ","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"পৌরনীতি ও নাগরিকতা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"অর্থনীতি","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"বিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"কৃষিশিক্ষা","full":100,"pass":33,"optional":true,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}}]},{"id":"1770000012000","entryMode":"csv","school":"ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়","preparedBy":"প্রধান শিক্ষক / ডেমো পরীক্ষক","pin":null,"cls":10,"group":"ব্যবসায় শিক্ষা","exam":"বার্ষিক পরীক্ষা","year":"2026","title":"দশম শ্রেণি — বার্ষিক পরীক্ষা — ২০২৬","students":[{"roll":"1","name":"নাঈমুর রহমান","optSubjects":["কৃষিশিক্ষা"]},{"roll":"2","name":"তাসনিম তাবাসসুম","optSubjects":["কৃষিশিক্ষা"]},{"roll":"3","name":"সাকিব আল হাসান","optSubjects":["কৃষিশিক্ষা"]},{"roll":"4","name":"জান্নাতুল ফেরদৌস","optSubjects":["কৃষিশিক্ষা"]},{"roll":"5","name":"রাকিবুল ইসলাম","optSubjects":["কৃষিশিক্ষা"]}],"subjects":[{"name":"বাংলা ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":18,"mcq":7}}},{"name":"বাংলা ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":24,"mcq":10},"4":{"cq":23,"mcq":10},"5":{"cq":46,"mcq":20}}},{"name":"ইংরেজি ১ম পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"ইংরেজি ২য় পত্র","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":null,"marks":{"1":82,"2":65,"3":52,"4":32,"5":25}},{"name":"গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":18,"mcq":7}}},{"name":"ধর্ম ও নৈতিক শিক্ষা","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"তথ্য ও যোগাযোগ প্রযুক্তি","full":50,"pass":17,"optional":false,"agriExempt":false,"parts":[{"code":"mcq","label":"বহুনির্বাচনী","full":25,"pass":9},{"code":"prac","label":"ব্যবহারিক","full":25,"pass":8}],"marks":{"1":{"mcq":21,"prac":21},"2":{"mcq":17,"prac":17},"3":{"mcq":14,"prac":14},"4":{"mcq":11,"prac":11},"5":{"mcq":16,"prac":16}}},{"name":"হিসাববিজ্ঞান","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":18,"mcq":7}}},{"name":"ফিন্যান্স ও ব্যাংকিং","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"ব্যবসায় উদ্যোগ","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"কৃষিশিক্ষা","full":100,"pass":33,"optional":true,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}},{"name":"উচ্চতর গণিত","full":100,"pass":33,"optional":false,"agriExempt":false,"parts":[{"code":"cq","label":"লিখিত","full":70,"pass":23},{"code":"mcq","label":"বহুনির্বাচনী","full":30,"pass":10}],"marks":{"1":{"cq":60,"mcq":26},"2":{"cq":48,"mcq":20},"3":{"cq":39,"mcq":17},"4":{"cq":32,"mcq":14},"5":{"cq":46,"mcq":20}}}]}],"savedAt":1770000099000},draft=[],kids=[],active=null,found=null,importedTransfer=null,pendingTransfer=null,showTabParts=false;
+
+const middle=['বাংলা ১ম পত্র','বাংলা ২য় পত্র','ইংরেজি ১ম পত্র','ইংরেজি ২য় পত্র','গণিত','বিজ্ঞান','বাংলাদেশ ও বিশ্বপরিচয়','ধর্ম ও নৈতিক শিক্ষা','তথ্য ও যোগাযোগ প্রযুক্তি','কৃষিশিক্ষা'];
+const secondaryBase=['বাংলা ১ম পত্র','বাংলা ২য় পত্র','ইংরেজি ১ম পত্র','ইংরেজি ২য় পত্র','গণিত','ধর্ম ও নৈতিক শিক্ষা','তথ্য ও যোগাযোগ প্রযুক্তি'];
+const groups={
+  'সাধারণ':['বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা','ভূগোল ও পরিবেশ','পৌরনীতি ও নাগরিকতা','অর্থনীতি','কৃষিশিক্ষা','উচ্চতর গণিত'],
+  'বিজ্ঞান':['পদার্থবিজ্ঞান','রসায়ন','জীববিজ্ঞান','বাংলাদেশ ও বিশ্বপরিচয়','উচ্চতর গণিত','কৃষিশিক্ষা'],
+  'মানবিক':['বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা','ভূগোল ও পরিবেশ','পৌরনীতি ও নাগরিকতা','অর্থনীতি','বিজ্ঞান','কৃষিশিক্ষা'],
+  'ব্যবসায় শিক্ষা':['হিসাববিজ্ঞান','ফিন্যান্স ও ব্যাংকিং','ব্যবসায় উদ্যোগ','কৃষিশিক্ষা','উচ্চতর গণিত']
+};
+
+function bn(v){return String(v??'').replace(/[0-9]/g,d=>'০১২৩৪৫৬৭৮৯'[+d])}
+function en(v){return String(v??'').replace(/[০-৯]/g,d=>String('০১২৩৪৫৬৭৮৯'.indexOf(d)))}
+function save(){db.savedAt=Date.now();try{localStorage.setItem(KEY,JSON.stringify(db));}catch(e){console.warn('Storage error:',e);}}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(t){let x=document.getElementById('toast');x.textContent=t;x.style.display='block';clearTimeout(window.__tt);window.__tt=setTimeout(()=>x.style.display='none',2400)}
+function screen(id){['home','create','studentSetup','entry','preview','settings'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id))}
+function home(){screen('home');render()}
+const BRAND_KEY='dhumghat_marksheet_brand_v1';
+let brand=JSON.parse(localStorage.getItem(BRAND_KEY)||'null')||{schoolName:'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়',founded:'স্থাপিত — ১৯৭১',principalName:'',teacherName:'',logo:'',principalSig:'',teacherSig:''};
+function saveBrand(){try{localStorage.setItem(BRAND_KEY,JSON.stringify(brand));}catch(e){alert('ছবির ফাইলটি বড়। ছোট JPEG/PNG ছবি ব্যবহার করুন (প্রতি ছবি ৫০০ KB-এর মধ্যে)।');}}
+function saveBrandText(){['schoolName','founded','principalName','teacherName'].forEach(k=>{let el=document.getElementById('brand'+k[0].toUpperCase()+k.slice(1));if(el)brand[k]=el.value.trim();});saveBrand();}
+function saveBrandImage(ev,key){let f=ev.target.files&&ev.target.files[0];if(!f)return;if(!['image/jpeg','image/png'].includes(f.type)){alert('শুধু JPEG বা PNG ছবি দিন।');ev.target.value='';return;}if(f.size>500*1024){alert('ছবিটি ৫০০ KB-এর চেয়ে বড়। ছোট সাইজের ছবি দিন।');ev.target.value='';return;}let rd=new FileReader();rd.onload=()=>{brand[key]=rd.result;saveBrand();let st=document.getElementById(key==='logo'?'logoStatus':key==='principalSig'?'principalSigStatus':'teacherSigStatus');if(st)st.textContent='ছবি সংরক্ষিত হয়েছে।';};rd.readAsDataURL(f);}
+function clearBrandImage(key){brand[key]='';saveBrand();let st=document.getElementById(key==='logo'?'logoStatus':key==='principalSig'?'principalSigStatus':'teacherSigStatus');if(st)st.textContent='কোনো ছবি দেওয়া নেই।';}
+function openSettings(){screen('settings');manage();['schoolName','founded','principalName','teacherName'].forEach(k=>{let el=document.getElementById('brand'+k[0].toUpperCase()+k.slice(1));if(el)el.value=brand[k]||'';});[['logo','logoStatus'],['principalSig','principalSigStatus'],['teacherSig','teacherSigStatus']].forEach(([k,id])=>{let el=document.getElementById(id);if(el)el.textContent=brand[k]?'ছবি সংরক্ষিত আছে।':'কোনো ছবি দেওয়া নেই।';});}
+
+function makeParts(type, cls){
+  if(type==='cq70_mcq30') return [{code:'cq',label:'লিখিত',full:70,pass:23},{code:'mcq',label:'বহুনির্বাচনী',full:30,pass:10}];
+  if(type==='cq50_mcq25_prac25') return [{code:'cq',label:'লিখিত',full:50,pass:17},{code:'mcq',label:'বহুনির্বাচনী',full:25,pass:8},{code:'prac',label:'ব্যবহারিক',full:25,pass:8}];
+  if(type==='ict25_25') return [{code:'mcq',label:'বহুনির্বাচনী',full:25,pass:9},{code:'prac',label:'ব্যবহারিক',full:25,pass:8}];
+  return null;
+}
+
+function buildDefaultSubject(name, cls, grp){
+  if(cls<9){
+    if(name==='বাংলা ১ম পত্র' || name==='ইংরেজি ১ম পত্র') return {name,full:100,pass:33,optional:false,agriExempt:false,parts:null};
+    if(name==='বাংলা ২য় পত্র' || name==='ইংরেজি ২য় পত্র') return {name,full:50,pass:17,optional:false,agriExempt:false,parts:null};
+    if(name==='তথ্য ও যোগাযোগ প্রযুক্তি') return {name,full:50,pass:17,optional:false,agriExempt:false,parts:[{code:'mcq',label:'বহুনির্বাচনী',full:25,pass:9},{code:'prac',label:'ব্যবহারিক',full:25,pass:8}]};
+    if(name==='কৃষিশিক্ষা') return {name,full:50,pass:17,optional:false,agriExempt:false,parts:[{code:'cq',label:'লিখিত',full:25,pass:9},{code:'prac',label:'ব্যবহারিক',full:25,pass:8}]};
+    return {name,full:100,pass:33,optional:false,agriExempt:false,parts:null};
+  }
+  if(name==='ইংরেজি ১ম পত্র' || name==='ইংরেজি ২য় পত্র') return {name,full:100,pass:33,optional:false,agriExempt:false,parts:null};
+  if(name==='তথ্য ও যোগাযোগ প্রযুক্তি') return {name,full:50,pass:17,optional:false,agriExempt:false,parts:[{code:'mcq',label:'বহুনির্বাচনী',full:25,pass:9},{code:'prac',label:'ব্যবহারিক',full:25,pass:8}]};
+  if(name==='পদার্থবিজ্ঞান' || name==='রসায়ন' || name==='জীববিজ্ঞান') return {name,full:100,pass:33,optional:false,agriExempt:false,parts:[{code:'cq',label:'লিখিত',full:50,pass:17},{code:'mcq',label:'বহুনির্বাচনী',full:25,pass:8},{code:'prac',label:'ব্যবহারিক',full:25,pass:8}]};
+  return {name,full:100,pass:33,optional:false,agriExempt:false,parts:[{code:'cq',label:'লিখিত',full:70,pass:23},{code:'mcq',label:'বহুনির্বাচনী',full:30,pass:10}]};
+}
+
+function syncSubTotals(s){
+  if(Array.isArray(s.parts) && s.parts.length){
+    s.full = s.parts.reduce((a,p)=>a+(+p.full||0),0);
+    s.pass = s.parts.reduce((a,p)=>a+(+p.pass||0),0);
+  }
+}
+
+
+let editingProjectId = null;
+function backToEntryFromPreview(){
+  if(active) openEntry(active, true);
+  else home();
+}
+function openRecreateProject(id){
+  let p = db.projects.find(x=>x.id===id);
+  if(!p) return;
+  editingProjectId = p.id;
+  kids = [];
+  importedTransfer = null;
+  screen('create');
+  document.querySelector('input[name="entrymode"][value="'+(p.entryMode||'csv')+'"]').checked = true;
+  setEntryMode();
+  document.getElementById('transferNew').value = '';
+  document.getElementById('file').value = '';
+  document.getElementById('fileinfo').textContent = `${bn(p.students.length)} জন শিক্ষার্থী সংরক্ষিত আছে। নতুন CSV দিলে আপডেট হবে।`;
+  document.getElementById('cls').value = String(p.cls || 6);
+  document.getElementById('grp').value = p.group || 'সাধারণ';
+  document.getElementById('grp').disabled = (+p.cls || 6) < 9;
+  document.getElementById('year').value = bn(p.year || '২০২৬');
+  document.getElementById('schoolName').value = p.school || 'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়';
+  document.getElementById('exam').value = p.exam || 'বার্ষিক পরীক্ষা';
+  document.getElementById('preparedBy').value = p.preparedBy || '';
+  draft = (p.subjects || []).map(s=>({
+    name: s.name,
+    full: +s.full,
+    pass: +s.pass,
+    optional: !!s.optional,
+    agriExempt: !!s.agriExempt,
+    parts: Array.isArray(s.parts) && s.parts.length ? s.parts.map(pt=>({...pt})) : null
+  }));
+  renderSubs();
+}
+
+function newProject(){
+  editingProjectId=null;
+  screen('create');kids=[];importedTransfer=null;
+  document.querySelector('input[name="entrymode"][value="csv"]').checked=true;setEntryMode();
+  document.getElementById('file').value='';
+  document.getElementById('fileinfo').textContent='';document.getElementById('exam').value='বার্ষিক পরীক্ষা';
+  document.getElementById('preparedBy').value='';
+  document.getElementById('schoolName').value='ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়';
+  document.getElementById('year').value='২০২৬';
+  defaults();
+}
+
+function defaults(){
+  let c=+document.getElementById('cls').value,g=document.getElementById('grp').value;
+  document.getElementById('grp').disabled=c<9;
+  let list = c<9 ? middle : secondaryBase.concat(groups[g]||[]);
+  draft = list.map(name=>buildDefaultSubject(name,c,g));
+  renderSubs();
+}
+
+function addSub(preset){
+  let c=+document.getElementById('cls').value;
+  let parts=makeParts(preset,c);
+  let full=parts?parts.reduce((a,p)=>a+p.full,0):100;
+  let pass=parts?parts.reduce((a,p)=>a+p.pass,0):33;
+  draft.push({name:'নতুন বিষয়',full,pass,optional:false,agriExempt:false,parts});
+  renderSubs();
+}
+
+function insertSubAfter(i){
+  draft.splice(i+1, 0, {name:'নতুন বিষয়',full:100,pass:33,optional:false,agriExempt:false,parts:null});
+  renderSubs();
+}
+
+function addPartToSub(i){
+  let s=draft[i];
+  if(!Array.isArray(s.parts)){
+    let baseFull = (+s.full===50) ? 25 : Math.max(20, (+s.full||50) - 25);
+    let basePass = Math.round(baseFull * 0.33);
+    s.parts=[{code:'cq',label:'লিখিত',full:baseFull,pass:basePass}];
+  }
+  let hasMcq = s.parts.some(p=>p.label==='বহুনির্বাচনী' || p.code==='mcq');
+  let hasPrac = s.parts.some(p=>p.label==='ব্যবহারিক' || p.code==='prac');
+  if(!hasMcq) s.parts.push({code:'mcq',label:'বহুনির্বাচনী',full:25,pass:8});
+  else if(!hasPrac) s.parts.push({code:'prac',label:'ব্যবহারিক',full:25,pass:8});
+  else s.parts.push({code:'cq',label:'লিখিত',full:25,pass:8});
+  syncSubTotals(s);
+  renderSubs();
+}
+
+function removePartFromSub(i,pi){
+  let s=draft[i];
+  if(!Array.isArray(s.parts)) return;
+  s.parts.splice(pi,1);
+  if(!s.parts.length) s.parts=null;
+  else syncSubTotals(s);
+  renderSubs();
+}
+
+function toggleDotsMenu(idx, ev){
+  if(ev) ev.stopPropagation();
+  document.querySelectorAll('.dots-menu.open').forEach((el,k)=>{
+    if(k!==idx) el.classList.remove('open');
+  });
+  let menu=document.getElementById('dots-menu-'+idx);
+  if(menu) menu.classList.toggle('open');
+}
+document.addEventListener('click',()=>{
+  document.querySelectorAll('.dots-menu.open').forEach(el=>el.classList.remove('open'));
+});
+
+function renderSubs(){
+  document.getElementById('subs').innerHTML=draft.map((s,i)=>{
+    let hasParts=Array.isArray(s.parts)&&s.parts.length>0;
+    let partsHtml=hasParts?`
+      <div class="sub-right-wrap">
+        <div class="sub-parts">
+          <div class="sub-parts-title">
+            <span>সেকশন (${esc(s.name)})</span>
+            <span style="display:inline-flex;gap:4px;align-items:center">
+              <button type="button" class="iconbtn" title="সেকশন যোগ করুন" onclick="addPartToSub(${i})">＋</button>
+              <button type="button" class="iconbtn del" title="সব সেকশন বাদ দিন" onclick="draft[${i}].parts=null;renderSubs()">×</button>
+            </span>
+          </div>
+          <div class="part-head"><span>সেকশন</span><span>পূর্ণমান</span><span>পাস নম্বর</span><span>বাদ</span></div>
+          ${s.parts.map((pt,pi)=>`
+            <div class="part-row">
+              <select aria-label="সেকশনের ক্যাটাগরি" onchange="draft[${i}].parts[${pi}].label=this.value;draft[${i}].parts[${pi}].code=(this.value==='বহুনির্বাচনী'?'mcq':this.value==='ব্যবহারিক'?'prac':'cq')"><option value="লিখিত" ${pt.label==='লিখিত'||pt.label==='সিকিউ'?'selected':''}>লিখিত</option><option value="বহুনির্বাচনী" ${pt.label==='বহুনির্বাচনী'||pt.label==='এমসিকিউ'?'selected':''}>বহুনির্বাচনী</option><option value="ব্যবহারিক" ${pt.label==='ব্যবহারিক'?'selected':''}>ব্যবহারিক</option></select>
+              <input aria-label="সেকশনের পূর্ণমান" type="text" inputmode="decimal" value="${bn(pt.full)}" oninput="this.value=bn(en(this.value))" onchange="draft[${i}].parts[${pi}].full=+en(this.value);syncSubTotals(draft[${i}]);renderSubs()">
+              <input aria-label="সেকশনের পাস নম্বর" type="text" inputmode="decimal" value="${bn(pt.pass)}" oninput="this.value=bn(en(this.value))" onchange="draft[${i}].parts[${pi}].pass=+en(this.value);syncSubTotals(draft[${i}])">
+              <button type="button" class="iconbtn del" title="সেকশন কাটুন" onclick="removePartFromSub(${i},${pi});renderSubs()">×</button>
+            </div>
+          `).join('')}
+        </div>
+      </div>`:'';
+    return `<div class="sub-card">
+      <div class="sub-top">
+        <span class="subject-no">${bn(i+1)}</span>
+        <div class="mark-col"><span class="field-tag">বিষয়</span><input aria-label="বিষয়ের নাম" value="${esc(s.name)}" onchange="draft[${i}].name=this.value;renderSubs()"><label style="display:flex;align-items:center;gap:5px;margin:4px 0 0;font-size:11px"><input type="checkbox" style="width:auto;margin:0" ${s.optional?'checked':''} onchange="draft[${i}].optional=this.checked"> ঐচ্ছিক বিষয়</label></div>
+        <div class="marks-pair" style="display:contents">
+          <div><span class="field-tag">মোট মার্ক</span><input aria-label="পূর্ণ নম্বর" type="text" inputmode="decimal" ${hasParts?'readonly':''} value="${bn(s.full)}" oninput="this.value=bn(en(this.value))" onchange="draft[${i}].full=+en(this.value)"></div>
+          <div><span class="field-tag">পাস নম্বর</span><input aria-label="পাস নম্বর" type="text" inputmode="decimal" ${hasParts?'readonly':''} value="${bn(s.pass)}" oninput="this.value=bn(en(this.value))" onchange="draft[${i}].pass=+en(this.value)"></div>
+        </div>
+        <div class="actions-col" style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;padding-top:14px">
+          <div class="dots-wrap">
+            <button type="button" class="dots-btn" title="আরও অপশন" onclick="toggleDotsMenu(${i},event)">⋮</button>
+            <div id="dots-menu-${i}" class="dots-menu" onclick="event.stopPropagation()">
+              <button type="button" class="dots-item" onclick="addPartToSub(${i});toggleDotsMenu(${i},event)">＋ সেকশন যোগ</button>
+              <button type="button" class="dots-item" onclick="insertSubAfter(${i})">＋ নতুন বিষয় যোগ</button>
+              <button type="button" class="dots-item" onclick="move(${i},-1)">↑ উপরে নিন</button>
+              <button type="button" class="dots-item" onclick="move(${i},1)">↓ নিচে নিন</button>
+              <button type="button" class="dots-item del" onclick="draft.splice(${i},1);renderSubs()">× বিষয় বাদ দিন</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      ${partsHtml}
+    </div>`;
+  }).join('');
+}
+
+function move(i,d){let j=i+d;if(j<0||j>=draft.length)return;[draft[i],draft[j]]=[draft[j],draft[i]];renderSubs()}
+function parseCSV(text){let rows=[],row=[],cell='',q=false;for(let i=0;i<text.length;i++){let c=text[i];if(c==='"'&&q&&text[i+1]==='"'){cell+='"';i++;}else if(c==='"'){q=!q;}else if(c===','&&!q){row.push(cell);cell='';}else if((c==='\n'||c==='\r')&&!q){if(c==='\r'&&text[i+1]==='\n')i++;row.push(cell);if(row.some(x=>x.trim()))rows.push(row);row=[];cell='';}else cell+=c;}row.push(cell);if(row.some(x=>x.trim()))rows.push(row);return rows;}
+function setEntryMode(){let mode=document.querySelector('input[name="entrymode"]:checked').value;document.getElementById('csvbox').classList.toggle('hidden',mode!=='csv');document.getElementById('manualinfo').classList.toggle('hidden',mode!=='manual');if(mode==='manual'){kids=[];document.getElementById('fileinfo').textContent='';}}
+
+document.getElementById('file').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;let t=await f.text();kids=[];let data=parseCSV(t.replace(/^\uFEFF/,''));data.forEach((a,i)=>{if(i===0&&/roll|রোল|রোল নম্বর/i.test(a[0]))return;if(a.length>1&&a[0].trim()&&a[1].trim())kids.push({roll:a[0].trim(),name:a[1].trim()})});let seen=new Set(),old=kids.length;kids=kids.filter(x=>{let k=en(x.roll).trim();if(seen.has(k))return false;seen.add(k);return true});document.getElementById('fileinfo').textContent=`${bn(kids.length)} জন শিক্ষার্থী পাওয়া গেছে। ${bn(old-kids.length)}টি একই রোল বাদ দেওয়া হয়েছে।`;});
+
+
+
+function normalizeMarkEntry(val, sub){
+  if(val===undefined || val===null) return null;
+  if(typeof val==='object'){
+    let out={};
+    (sub.parts||[]).forEach((pt,idx)=>{
+      let k=pt.code||('p'+idx);
+      let raw=val[k]!==undefined?val[k]:val[pt.label];
+      if(raw!==undefined && raw!=='' && raw!==null) out[k]=+raw;
+    });
+    return Object.keys(out).length?out:null;
+  }
+  if(Array.isArray(sub.parts) && sub.parts.length){
+    return {[(sub.parts[0].code||'p0')]:+val};
+  }
+  return +val;
+}
+
+function create(){
+  try{
+  let c=+document.getElementById('cls').value;
+  let school=(document.getElementById('schoolName').value||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়').trim();
+  let preparedBy=document.getElementById('preparedBy').value.trim();
+  let pin=null;
+  let e=document.getElementById('exam').value.trim()||'বার্ষিক পরীক্ষা';
+  let y=en(document.getElementById('year').value).trim()||'২০২৬';
+  let modeEl=document.querySelector('input[name="entrymode"]:checked');
+  let mode=modeEl?modeEl.value:'manual';
+  if(!draft.length){toast('কমপক্ষে একটি বিষয় রাখুন।');return}
+  if(mode==='csv'&&!kids.length&&!editingProjectId){toast('শিক্ষার্থীদের সিএসভি ফাইল দিন অথবা ম্যানুয়াল ইনপুট বেছে নিন।');return}
+  for(const s of draft){
+    if(!s.name.trim()) {toast('বিষয়ের নাম খালি রাখা যাবে না।');return;}
+    if(Array.isArray(s.parts)&&s.parts.length){
+      if(s.parts.some(p=>!p.label.trim()||p.full<=0||p.pass<0||p.pass>p.full)){toast(`${s.name}-এর অংশের নম্বর যাচাই করুন।`);return;}
+      syncSubTotals(s);
+    }else if(s.full<=0||s.pass<0||s.pass>s.full){toast(`${s.name}-এর পূর্ণমান ও পাস নম্বর যাচাই করুন।`);return;}
+  }
+  let p={
+    id:Date.now().toString(),
+    entryMode:mode,
+    school,
+    preparedBy,
+    pin,
+    cls:c,
+    group:c>=9?document.getElementById('grp').value:'',
+    exam:e,
+    year:y,
+    title:`${['','','','','','','ষষ্ঠ','সপ্তম','অষ্টম','নবম','দশম'][c]} শ্রেণি — ${e} — ${bn(y)}`,
+    students:mode==='csv'?kids.map(x=>({...x,optSubjects:[]})):[],
+    subjects:draft.map(s=>{
+      let srcSub=importedTransfer?.subjects?.find(x=>x.name===s.name);
+      let marks={};
+      if(srcSub && srcSub.marks){
+        Object.keys(srcSub.marks).forEach(rk=>{
+          let nm=normalizeMarkEntry(srcSub.marks[rk],s);
+          if(nm!==null) marks[rk]=nm;
+        });
+      }
+      return {
+        name:s.name,
+        full:+s.full,
+        pass:+s.pass,
+        optional:!!s.optional,
+        agriExempt:!!s.agriExempt,
+        parts:Array.isArray(s.parts)&&s.parts.length?s.parts.map((pt,idx)=>({code:pt.code||('p'+idx),label:pt.label,full:+pt.full,pass:+pt.pass})):null,
+        marks
+      };
+    })
+  };
+  if(editingProjectId){
+    let existing = db.projects.find(x=>x.id===editingProjectId);
+    if(existing){
+      p.id = existing.id;
+      p.pin = existing.pin || null;
+      if(mode!=='csv' && !kids.length){
+        p.students = existing.students || [];
+      }
+      // Preserve existing marks where subject name matches
+      p.subjects.forEach(ns=>{
+        let oldSub = (existing.subjects||[]).find(os=>os.name===ns.name);
+        if(oldSub && oldSub.marks){
+          let mergedMarks = {};
+          Object.keys(oldSub.marks).forEach(rk=>{
+            let nm = normalizeMarkEntry(oldSub.marks[rk], ns);
+            if(nm!==null) mergedMarks[rk] = nm;
+          });
+          ns.marks = {...mergedMarks, ...ns.marks};
+        }
+      });
+      db.projects = db.projects.map(x=>x.id===existing.id ? p : x);
+    }else{
+      db.projects.unshift(p);
+    }
+    editingProjectId = null;
+  }else{
+    db.projects.unshift(p);
+  }
+  save();importedTransfer=null;
+  toast('সংরক্ষণ হয়েছে।');
+  if(mode==='manual') openStudentSetup(p.id); else openEntry(p.id, true);
+  }catch(err){
+    alert('সংরক্ষণ করতে সমস্যা হয়েছে: '+(err&&err.message?err.message:err));
+  }
+}
+
+function openStudentSetup(id){active=id;let p=get();screen('studentSetup');document.getElementById('setupname').value='';document.getElementById('setuproll').value='';renderStudentSetup();}
+function renderStudentSetup(){let p=get();if(!p)return;document.getElementById('setupinfo').innerHTML=`<b>${esc(p.title)}</b><div class="muted">${esc(p.school||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়')} · ${bn(p.subjects.length)}টি বিষয় · ${bn(p.students.length)} জন শিক্ষার্থী যোগ করা হয়েছে</div>`;document.getElementById('studentlist').innerHTML=p.students.length?`<div class="tablewrap"><table><thead><tr><th>ক্রম</th><th>রোল</th><th>শিক্ষার্থীর নাম</th><th>বাদ</th></tr></thead><tbody>${p.students.map((st,i)=>`<tr><td>${bn(i+1)}</td><td>${esc(bn(st.roll))}</td><td>${esc(st.name)}</td><td><button class="iconbtn del" onclick="removeSetupStudent('${esc(String(st.roll))}')">×</button></td></tr>`).join('')}</tbody></table></div>`:'<p class="muted">এখনো কোনো শিক্ষার্থী যোগ করা হয়নি।</p>';}
+function addSetupStudent(){let p=get(),name=document.getElementById('setupname').value.trim(),roll=en(document.getElementById('setuproll').value).trim();if(!name||!roll){toast('শিক্ষার্থীর নাম ও রোল নম্বর দিন।');return;}if(p.students.some(x=>en(x.roll).trim()===roll)){toast('এই রোল নম্বরটি আগে যোগ করা হয়েছে।');return;}p.students.push({roll,name,optSubjects:[]});save();document.getElementById('setupname').value='';document.getElementById('setuproll').value='';renderStudentSetup();document.getElementById('setupname').focus();}
+function removeSetupStudent(roll){let p=get();if(!confirm('এই শিক্ষার্থীর তথ্য বাদ দেবেন?'))return;p.students=p.students.filter(x=>String(x.roll)!==String(roll));p.subjects.forEach(s=>{delete s.marks[roll]});save();renderStudentSetup();}
+function finishStudentSetup(){let p=get();if(!p.students.length){toast('আগে অন্তত একজন শিক্ষার্থীর তথ্য যোগ করুন।');return;}openEntry(p.id)}
+
+let unlockedPins = {};
+function openAddPinModal(pid){
+  let p=db.projects.find(x=>x.id===pid);
+  if(!p)return;
+  let hasPin = !!(p.pin && /^[0-9]{4}$/.test(String(p.pin)));
+  document.getElementById('modalroot').innerHTML=`<div class="modal"><div class="modalbox" style="max-width:430px">
+    <h3>পিন অ্যাড করুন</h3>
+    <p class="muted"><b>${esc(p.title)}</b>${p.preparedBy?'<br>শিক্ষক: <b>'+esc(p.preparedBy)+'</b>':''}</p>
+    <div id="pinViewBox" class="notice ${hasPin?'':'hidden'}">
+      <span>সংরক্ষিত পিন: </span><strong id="pinMaskedText">••••</strong>
+      <button type="button" class="btn light" style="padding:4px 9px;font-size:12px;margin-left:8px" onclick="toggleSavedPinView('${p.id}')">পিন দেখুন</button>
+    </div>
+    <p class="muted">৪ ডিজিটের একটি পিন দিন। পিন সেট করলে নম্বর এন্ট্রিতে ঢুকতে এই পিন লাগবে।</p>
+    <label>৪ ডিজিটের পিন নম্বর</label>
+    <input id="setPinInput" type="password" inputmode="numeric" maxlength="4" placeholder="৪ ডিজিট লিখুন" oninput="this.value=en(this.value).replace(/[^0-9]/g,'').slice(0,4)" onkeydown="if(event.key==='Enter')saveProjectPin('${p.id}')">
+    <div id="setPinErr" class="warnbox hidden">অনুগ্রহ করে ৪ ডিজিটের নম্বর পিন দিন।</div>
+    <div class="actions">
+      <button class="btn" onclick="saveProjectPin('${p.id}')">পিন সংরক্ষণ</button>
+      <button class="btn light" onclick="closeModal()">বাতিল</button>
+    </div>
+  </div></div>`;
+  window.__pinShown = false;
+  setTimeout(()=>{let el=document.getElementById('setPinInput');if(el)el.focus();},50);
+}
+function toggleSavedPinView(pid){
+  let p=db.projects.find(x=>x.id===pid);
+  if(!p || !p.pin)return;
+  window.__pinShown = !window.__pinShown;
+  let txt=document.getElementById('pinMaskedText');
+  if(txt) txt.textContent = window.__pinShown ? bn(p.pin) : '••••';
+}
+function saveProjectPin(pid){
+  let p=db.projects.find(x=>x.id===pid);
+  if(!p)return;
+  let val=en(document.getElementById('setPinInput').value).replace(/[^0-9]/g,'').trim();
+  if(!/^[0-9]{4}$/.test(val)){
+    document.getElementById('setPinErr').classList.remove('hidden');
+    return;
+  }
+  p.pin=val;
+  unlockedPins[pid]=false;
+  save();
+  closeModal();
+  toast('পিন সংরক্ষণ হয়েছে।');
+}
+function ensureProjectPin(p, actionFn){
+  if(!p)return;
+  if(!p.pin || !/^[0-9]{4}$/.test(String(p.pin))){actionFn();return;}
+  if(unlockedPins[p.id]){actionFn();return;}
+  document.getElementById('modalroot').innerHTML=`<div class="modal"><div class="modalbox" style="max-width:420px">
+    <h3>পিন নম্বর দিন</h3>
+    <p class="muted"><b>${esc(p.title)}</b>${p.preparedBy?'<br>শিক্ষক: <b>'+esc(p.preparedBy)+'</b>':''}</p>
+    <p class="muted">নম্বর এন্ট্রিতে প্রবেশ করতে ৪ ডিজিটের পিন নম্বর দিন।</p>
+    <label>৪ ডিজিটের পিন নম্বর</label>
+    <input id="pinVerifyInput" type="password" inputmode="numeric" maxlength="4" placeholder="৪ ডিজিটের পিন লিখুন" oninput="this.value=en(this.value).replace(/[^0-9]/g,'').slice(0,4)" onkeydown="if(event.key==='Enter')submitPinVerify('${p.id}')">
+    <div id="pinVerifyErr" class="warnbox hidden">ভুল পিন নম্বর! সঠিক ৪ ডিজিটের পিন দিন।</div>
+    <div class="actions">
+      <button class="btn" onclick="submitPinVerify('${p.id}')">প্রবেশ করুন</button>
+      <button class="btn light" onclick="closeModal()">বাতিল</button>
+    </div>
+  </div></div>`;
+  window.__pendingPinAction = actionFn;
+  setTimeout(()=>{let el=document.getElementById('pinVerifyInput');if(el)el.focus();},50);
+}
+function submitPinVerify(pid){
+  let p=db.projects.find(x=>x.id===pid);
+  let entered=en(document.getElementById('pinVerifyInput').value).trim();
+  if(!p || entered!==String(p.pin)){
+    document.getElementById('pinVerifyErr').classList.remove('hidden');
+    return;
+  }
+  unlockedPins[pid]=true;
+  let fn=window.__pendingPinAction;
+  window.__pendingPinAction=null;
+  closeModal();
+  if(typeof fn==='function')fn();
+}
+function openEntryWithPin(id){
+  let p=db.projects.find(x=>x.id===id);
+  ensureProjectPin(p, ()=>openEntry(id, true));
+}
+function openStudentSetupWithPin(id){
+  let p=db.projects.find(x=>x.id===id);
+  ensureProjectPin(p, ()=>openStudentSetup(id));
+}
+
+function get(){return db.projects.find(p=>p.id===active)}
+
+function isSubjectActiveForStudent(p, sub, st){
+  if(!sub.optional) return true;
+  if(Array.isArray(st.optSubjects) && st.optSubjects.length){
+    return st.optSubjects.includes(sub.name);
+  }
+  let m=sub.marks?.[st.roll];
+  if(m!==undefined && m!==null) return true;
+  let otherOptWithMarks=p.subjects.some(o=>o.optional && o.name!==sub.name && o.marks?.[st.roll]!==undefined);
+  if(otherOptWithMarks) return false;
+  return true;
+}
+
+function getSubTotal(sub, markVal){
+  if(markVal===undefined || markVal===null) return null;
+  if(Array.isArray(sub.parts) && sub.parts.length){
+    if(typeof markVal!=='object') return +markVal;
+    let sum=0, any=false;
+    sub.parts.forEach((pt,idx)=>{
+      let k=pt.code||('p'+idx);
+      let v=markVal[k];
+      if(v!==undefined && v!=='' && v!==null && !Number.isNaN(+v)){ sum+=+v; any=true; }
+    });
+    return any?sum:null;
+  }
+  return +markVal;
+}
+
+function isSubComplete(sub, markVal){
+  if(markVal===undefined || markVal===null) return false;
+  if(Array.isArray(sub.parts) && sub.parts.length){
+    if(typeof markVal!=='object') return false;
+    return sub.parts.every((pt,idx)=>{
+      let k=pt.code||('p'+idx);
+      let v=markVal[k];
+      return v!==undefined && v!=='' && v!==null && !Number.isNaN(+v);
+    });
+  }
+  return !Number.isNaN(+markVal);
+}
+
+function isSubPassed(sub, markVal, p, st){
+  if(sub.agriExempt) return true;
+  if(!isSubComplete(sub, markVal)) return false;
+  if(Array.isArray(sub.parts) && sub.parts.length){
+    return sub.parts.every((pt,idx)=>{
+      let k=pt.code||('p'+idx);
+      let v=+markVal[k];
+      let reqPass = (pt.full===25 && /ব্যবহারিক/.test(pt.label)) ? Math.max(+pt.pass||0, 8) : (+pt.pass||0);
+      return v >= reqPass;
+    });
+  }
+  let tot=getSubTotal(sub, markVal);
+  return tot >= (+sub.pass||0);
+}
+
+function gradeFromPercent(pct){
+  if(pct>=80) return {gp:5.00, grade:'A+'};
+  if(pct>=70) return {gp:4.00, grade:'A'};
+  if(pct>=60) return {gp:3.50, grade:'A-'};
+  if(pct>=50) return {gp:3.00, grade:'B'};
+  if(pct>=40) return {gp:2.00, grade:'C'};
+  if(pct>=33) return {gp:1.00, grade:'D'};
+  return {gp:0.00, grade:'F'};
+}
+
+function openEntry(id, skipPinCheck){
+  active=id;let p=get();
+  if(!skipPinCheck && p && !unlockedPins[p.id]){ensureProjectPin(p, ()=>openEntry(id, true));return;}screen('entry');
+  document.getElementById('projectinfo').innerHTML=`<b>${esc(p.title)}</b><div class="muted">${esc(p.school||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়')} · ${bn(p.students.length)} জন শিক্ষার্থী · ${bn(p.subjects.length)}টি বিষয়${p.preparedBy?' · প্রস্তুতকারক শিক্ষক: '+esc(p.preparedBy):''}</div>`;
+  document.getElementById('subject').innerHTML=p.subjects.map((s,i)=>`<option value="${i}">${bn(i+1)}. ${esc(s.name)}${s.optional?' (ঐচ্ছিক)':''}</option>`).join('');
+  document.getElementById('subject').value='0';
+  renderMobilePartsForSubject();
+  renderLaptopEntry();
+  setEntryView(window.innerWidth <= 680 ? 'mobile' : 'laptop');
+}
+
+function renderMobilePartsForSubject(){
+  let p=get();if(!p)return;
+  let s=p.subjects[+document.getElementById('subject').value];
+  let box=document.getElementById('mobilePartsBox');
+  if(!s){box.innerHTML='';return;}
+  if(Array.isArray(s.parts) && s.parts.length){
+    box.innerHTML=`<div class="mobile-part-grid">${s.parts.map((pt,idx)=>{
+      let reqPass=(pt.full===25 && /ব্যবহারিক/.test(pt.label))?Math.max(+pt.pass||0,8):(+pt.pass||0);
+      return `<div><label>${esc(pt.label)} (পূর্ণ ${bn(pt.full)}, পাস ${bn(reqPass)})</label><input id="partinp-${idx}" data-code="${esc(pt.code||('p'+idx))}" data-full="${pt.full}" type="text" inputmode="decimal" oninput="this.value=bn(en(this.value))" onkeydown="if(event.key==='Enter')mobilePartEnter(${idx})"></div>`;
+    }).join('')}</div>`;
+  }else{
+    box.innerHTML=`<div><label>প্রাপ্ত নম্বর (পূর্ণ ${bn(s.full)}, পাস ${bn(s.pass)})</label><input id="mark" type="text" inputmode="decimal" oninput="this.value=bn(en(this.value))" onkeydown="if(event.key==='Enter')saveMark()"></div>`;
+  }
+}
+
+function focusFirstPartInput(){
+  let p=get(),s=p.subjects[+document.getElementById('subject').value];
+  if(Array.isArray(s.parts)&&s.parts.length){
+    let el=document.getElementById('partinp-0');if(el){el.focus();el.select();}
+  }else{
+    let el=document.getElementById('mark');if(el){el.focus();el.select();}
+  }
+}
+
+function mobilePartEnter(idx){
+  let next=document.getElementById(`partinp-${idx+1}`);
+  if(next){next.focus();next.select();}
+  else saveMark();
+}
+
+function setEntryView(mode){
+  let mobile=mode!=='laptop';
+  document.getElementById('mobileEntry').classList.toggle('hidden',!mobile);
+  document.getElementById('laptopEntry').classList.toggle('hidden',mobile);
+  document.getElementById('mobileViewBtn').className=mobile?'btn':'btn light';
+  document.getElementById('laptopViewBtn').className=mobile?'btn light':'btn';
+  if(!mobile)renderLaptopEntry();else{progress();suggestNextStudent();}
+}
+
+function renderLaptopEntry(){
+  let p=get();if(!p)return;
+  let computed=rows(p),byRoll={};computed.forEach(r=>byRoll[String(r.roll)]=r);
+  let cols=[];
+  p.subjects.forEach((sub,si)=>{
+    if(Array.isArray(sub.parts)&&sub.parts.length){
+      sub.parts.forEach((pt,pi)=>cols.push({si,pi,sub,pt,label:`${sub.name} — ${pt.label} (${bn(pt.full)})`}));
+    }else{
+      cols.push({si,pi:null,sub,pt:null,label:`${sub.name} (${bn(sub.full)})`});
+    }
+  });
+  let heads=cols.map(c=>`<th>${esc(c.label)}</th>`).join('');
+  let body=p.students.map((st,i)=>{
+    let r=byRoll[String(st.roll)]||{};
+    let cells=cols.map((c,ci)=>{
+      let sub=p.subjects[c.si];
+      let mv=sub.marks?.[st.roll];
+      let activeForSt=isSubjectActiveForStudent(p,sub,st);
+      let val='';
+      if(c.pi!==null){
+        let k=c.pt.code||('p'+c.pi);
+        if(mv && typeof mv==='object' && mv[k]!==undefined) val=bn(mv[k]);
+      }else{
+        if(mv!==undefined && mv!==null && typeof mv!=='object') val=bn(mv);
+      }
+      return `<td><input id="gridcell-${i}-${ci}" ${activeForSt?'':'disabled placeholder="—"'} type="text" inputmode="decimal" aria-label="${esc(st.name)} ${esc(c.label)}" value="${val}" oninput="this.value=bn(en(this.value))" onchange="saveGridCell(${i},${ci})" onkeydown="if(event.key==='Enter')gridCellEnter(event,${i},${ci})"></td>`;
+    }).join('');
+    let extraCol = p.cls>=9 ? `<td class="computed" id="gridgpa-${i}">${r.gpa===null||r.gpa===undefined?'—':bn(r.gpa.toFixed(2))}</td>` : '';
+    return `<tr id="gridrow-${i}"><td class="rollcell">${esc(bn(st.roll))}</td><td class="namecell">${esc(st.name)}</td>${cells}<td class="computed" id="gridtotal-${i}">${r.total===null||r.total===undefined?'—':bn(r.total)}</td>${extraCol}<td class="computed" id="gridpct-${i}">${r.pct===null||r.pct===undefined?'—':bn(r.pct.toFixed(2))+'%'}</td><td class="computed" id="gridstatus-${i}"><span class="status ${!r.complete?'incomplete':r.failed?'fail':'complete'}">${r.status||'অসম্পূর্ণ'}</span></td><td class="computed" id="gridrank-${i}">${bn(r.rank??'—')}</td></tr>`;
+  }).join('');
+  let extraHead = p.cls>=9 ? '<th>GPA</th>' : '';
+  document.getElementById('laptopTable').innerHTML=`<table class="laptop-entry-table"><thead><tr><th class="sticky-roll">রোল</th><th>শিক্ষার্থীর নাম</th>${heads}<th>মোট নম্বর</th>${extraHead}<th>শতকরা</th><th>অবস্থা</th><th>মেধাক্রম</th></tr></thead><tbody>${body}</tbody></table>`;
+}
+
+function getGridCols(p){
+  let cols=[];
+  p.subjects.forEach((sub,si)=>{
+    if(Array.isArray(sub.parts)&&sub.parts.length){
+      sub.parts.forEach((pt,pi)=>cols.push({si,pi,sub,pt}));
+    }else{
+      cols.push({si,pi:null,sub,pt:null});
+    }
+  });
+  return cols;
+}
+
+function saveGridCell(i,ci){
+  let p=get(),st=p.students[i],cols=getGridCols(p),c=cols[ci];
+  if(!st||!c)return false;
+  let sub=c.sub,input=document.getElementById(`gridcell-${i}-${ci}`);
+  if(!input)return false;
+  let v=en(input.value).trim();
+  let maxFull = c.pt ? +c.pt.full : +sub.full;
+  if(v!==''){
+    if(!/^[0-9]+(\.[0-9]+)?$/.test(v)||+v<0||+v>maxFull){
+      toast(`০ থেকে ${bn(maxFull)} এর মধ্যে নম্বর দিন।`);input.focus();return false;
+    }
+  }
+  if(c.pt){
+    let obj=(sub.marks[st.roll] && typeof sub.marks[st.roll]==='object') ? {...sub.marks[st.roll]} : {};
+    let k=c.pt.code||('p'+c.pi);
+    if(v==='') delete obj[k]; else obj[k]=+v;
+    if(Object.keys(obj).length===0) delete sub.marks[st.roll];
+    else sub.marks[st.roll]=obj;
+  }else{
+    if(v==='') delete sub.marks[st.roll];
+    else sub.marks[st.roll]=+v;
+  }
+  save();updateLaptopComputed();progress();return true;
+}
+
+function gridCellEnter(event,i,ci){
+  event.preventDefault();
+  if(!saveGridCell(i,ci))return;
+  let next=document.getElementById(`gridcell-${i+1}-${ci}`);
+  while(next && next.disabled){
+    i++;
+    next=document.getElementById(`gridcell-${i+1}-${ci}`);
+  }
+  if(next){next.focus();next.select();}
+  else toast('এই কলামের শেষ শিক্ষার্থী পর্যন্ত নম্বর এন্ট্রি হয়েছে।');
+}
+
+function updateLaptopComputed(){
+  let p=get(),rs=rows(p),byRoll={};rs.forEach(r=>byRoll[String(r.roll)]=r);
+  p.students.forEach((st,i)=>{
+    let r=byRoll[String(st.roll)]||{};
+    let total=document.getElementById(`gridtotal-${i}`),gpa=document.getElementById(`gridgpa-${i}`),percent=document.getElementById(`gridpct-${i}`),status=document.getElementById(`gridstatus-${i}`),rank=document.getElementById(`gridrank-${i}`);
+    if(total)total.textContent=r.total===null||r.total===undefined?'—':bn(r.total);
+    if(gpa)gpa.textContent=r.gpa===null||r.gpa===undefined?'—':bn(r.gpa.toFixed(2));
+    if(percent)percent.textContent=r.pct===null||r.pct===undefined?'—':bn(r.pct.toFixed(2))+'%';
+    if(status)status.innerHTML=`<span class="status ${!r.complete?'incomplete':r.failed?'fail':'complete'}">${r.status||'অসম্পূর্ণ'}</span>`;
+    if(rank)rank.textContent=bn(r.rank??'—');
+  });
+}
+
+function progress(){
+  let p=get(),s=p.subjects[+document.getElementById('subject').value];
+  let activeStudents=p.students.filter(st=>isSubjectActiveForStudent(p,s,st));
+  let n=activeStudents.filter(st=>isSubComplete(s,s.marks?.[st.roll])).length;
+  let total=activeStudents.length;
+  document.getElementById('prog').innerHTML=`${esc(s.name)}: ${bn(n)} / ${bn(total)} জনের সম্পূর্ণ নম্বর দেওয়া হয়েছে<div class="progress"><span style="width:${total?n/total*100:0}%"></span></div>`;
+}
+
+function subjectChanged(){renderMobilePartsForSubject();clearForm();progress();suggestNextStudent();if(!document.getElementById('laptopEntry').classList.contains('hidden'))renderLaptopEntry();}
+
+function suggestNextStudent(){
+  let p=get();if(!p)return;
+  let s=p.subjects[+document.getElementById('subject').value];
+  let st=p.students.find(x=>isSubjectActiveForStudent(p,s,x) && !isSubComplete(s,s.marks?.[x.roll]));
+  if(st){
+    document.getElementById('studentname').value=st.name;
+    document.getElementById('roll').value=bn(st.roll);
+    document.getElementById('studentname').readOnly=(p.entryMode||'csv')==='csv';
+    found=st;
+    loadExistingMarksIntoMobile(s,st);
+    focusFirstPartInput();
+  }else{clearForm();}
+}
+
+function loadExistingMarksIntoMobile(s, st){
+  let mv=s.marks?.[st.roll];
+  if(Array.isArray(s.parts)&&s.parts.length){
+    s.parts.forEach((pt,idx)=>{
+      let inp=document.getElementById(`partinp-${idx}`);
+      if(!inp)return;
+      let k=pt.code||('p'+idx);
+      inp.value=(mv && typeof mv==='object' && mv[k]!==undefined)?bn(mv[k]):'';
+    });
+  }else{
+    let inp=document.getElementById('mark');
+    if(inp) inp.value=(mv!==undefined && mv!==null && typeof mv!=='object')?bn(mv):'';
+  }
+}
+
+function manualNameLookup(){
+  let p=get();if(!p)return;
+  let s=p.subjects[+document.getElementById('subject').value];
+  let r=en(document.getElementById('roll').value).trim(),name=document.getElementById('studentname');
+  if(!r){if((p.entryMode||'csv')==='manual')name.readOnly=false;return;}
+  let st=p.students.find(x=>en(x.roll).trim()===r);
+  if(st){
+    if(!name.value.trim()||(p.entryMode||'csv')==='csv')name.value=st.name;
+    name.readOnly=(p.entryMode||'csv')==='csv';
+    found=st;
+    loadExistingMarksIntoMobile(s,st);
+  }else if((p.entryMode||'csv')==='manual'){name.readOnly=false;found=null;}
+}
+
+function clearForm(){
+  found=null;
+  document.getElementById('studentname').value='';
+  document.getElementById('studentname').readOnly=false;
+  document.getElementById('roll').value='';
+  document.querySelectorAll('#mobilePartsBox input').forEach(inp=>inp.value='');
+  document.getElementById('student').classList.add('hidden');
+}
+
+function saveMark(){
+  let p=get(),s=p.subjects[+document.getElementById('subject').value];
+  let r=en(document.getElementById('roll').value).trim(),nm=document.getElementById('studentname').value.trim();
+  if(!r){toast('রোল নম্বর লিখুন।');document.getElementById('roll').focus();return;}
+  let st=p.students.find(x=>en(x.roll).trim()===r);
+  if((p.entryMode||'csv')==='csv'){
+    if(!st){toast('এই রোলের শিক্ষার্থী সিএসভি তালিকায় নেই।');return;}
+    nm=st.name;document.getElementById('studentname').value=nm;
+  }else{
+    if(!st&&!nm){toast('নতুন শিক্ষার্থীর নাম লিখুন।');document.getElementById('studentname').focus();return;}
+    if(st&&!nm){nm=st.name;document.getElementById('studentname').value=nm;}
+  }
+  let storedVal=null;
+  if(Array.isArray(s.parts)&&s.parts.length){
+    let obj={};
+    for(let idx=0;idx<s.parts.length;idx++){
+      let pt=s.parts[idx];
+      let inp=document.getElementById(`partinp-${idx}`);
+      let raw=en(inp?inp.value:'').trim();
+      if(raw===''||!/^[0-9]+(\.[0-9]+)?$/.test(raw)||+raw<0||+raw>+pt.full){
+        toast(`${pt.label}-এ ০ থেকে ${bn(pt.full)} এর মধ্যে নম্বর দিন।`);
+        if(inp)inp.focus();
+        return;
+      }
+      obj[pt.code||('p'+idx)]=+raw;
+    }
+    storedVal=obj;
+  }else{
+    let inp=document.getElementById('mark');
+    let v=en(inp?inp.value:'').trim();
+    if(v===''||!/^[0-9]+(\.[0-9]+)?$/.test(v)||+v<0||+v>+s.full){
+      toast(`০ থেকে ${bn(s.full)} এর মধ্যে নম্বর দিন।`);
+      if(inp)inp.focus();
+      return;
+    }
+    storedVal=+v;
+  }
+  if(!st){st={roll:r,name:nm,optSubjects:[]};p.students.push(st);}
+  else if(nm&&st.name!==nm&&(p.entryMode||'csv')==='manual'){st.name=nm;}
+  if(s.optional){
+    st.optSubjects=[s.name];
+  }
+  s.marks[st.roll]=storedVal;
+  save();
+  document.getElementById('projectinfo').innerHTML=`<b>${esc(p.title)}</b><div class="muted">${esc(p.school||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়')} · ${bn(p.students.length)} জন শিক্ষার্থী · ${bn(p.subjects.length)}টি বিষয়</div>`;
+  progress();
+  if(!document.getElementById('laptopEntry').classList.contains('hidden'))renderLaptopEntry();
+  toast('নম্বর সংরক্ষণ হয়েছে।');
+  clearForm();suggestNextStudent();
+  if(!document.getElementById('roll').value)document.getElementById('roll').focus();
+}
+
+function rows(p){
+  let isSecondary = p.cls >= 9;
+  let mapped = p.students.map(st=>{
+    let subResults = p.subjects.map(s=>{
+      let active = isSubjectActiveForStudent(p,s,st);
+      if(!active) return {sub:s, active:false, complete:true, passed:true, total:0, pct:null, gp:0, grade:'—'};
+      let mv = s.marks?.[st.roll];
+      let comp = isSubComplete(s,mv);
+      let pass = comp ? isSubPassed(s,mv,p,st) : false;
+      let tot = getSubTotal(s,mv);
+      let full = +s.full || 100;
+      let pct = comp && tot!==null && full>0 ? (tot/full)*100 : null;
+      let gInfo = !comp ? {gp:0,grade:'—'} : (!pass ? {gp:0,grade:'F'} : gradeFromPercent(pct||0));
+      return {sub:s, active:true, mv, complete:comp, passed:pass, total:tot, pct, gp:gInfo.gp, grade:gInfo.grade};
+    });
+
+    function getPartScoreForJoint(sr, codeMatch, labelRegex){
+      if(!sr || !sr.mv) return 0;
+      if(typeof sr.mv === 'object' && Array.isArray(sr.sub.parts)){
+        let ptIdx = sr.sub.parts.findIndex(pt => pt.code===codeMatch || labelRegex.test(pt.label));
+        if(ptIdx >= 0){
+          let k = sr.sub.parts[ptIdx].code || ('p'+ptIdx);
+          let v = sr.mv[k];
+          return (v!==undefined && v!=='' && v!==null && !Number.isNaN(+v)) ? +v : 0;
+        }
+      }
+      return 0;
+    }
+
+    if(isSecondary){
+      let b1Idx=subResults.findIndex(x=>x.active && /বাংলা\s*১ম/.test(x.sub.name));
+      let b2Idx=subResults.findIndex(x=>x.active && /বাংলা\s*২য়/.test(x.sub.name));
+      if(b1Idx>=0 && b2Idx>=0){
+        let b1=subResults[b1Idx], b2=subResults[b2Idx];
+        if(b1.complete && b2.complete){
+          let b1HasParts = Array.isArray(b1.sub.parts) && b1.sub.parts.length>0;
+          let b2HasParts = Array.isArray(b2.sub.parts) && b2.sub.parts.length>0;
+          let combTot=(b1.total||0)+(b2.total||0);
+          let combFull=(+b1.sub.full||100)+(+b2.sub.full||100);
+          let jointPass = false;
+          if(b1HasParts || b2HasParts){
+            let cq1 = getPartScoreForJoint(b1, 'cq', /লিখিত|সিকিউ/);
+            let cq2 = getPartScoreForJoint(b2, 'cq', /লিখিত|সিকিউ/);
+            let mcq1 = getPartScoreForJoint(b1, 'mcq', /বহুনির্বাচনী|এমসিকিউ|নৈর্ব্যক্তিক/);
+            let mcq2 = getPartScoreForJoint(b2, 'mcq', /বহুনির্বাচনী|এমসিকিউ|নৈর্ব্যক্তিক/);
+            let prac1 = getPartScoreForJoint(b1, 'prac', /ব্যবহারিক/);
+            let prac2 = getPartScoreForJoint(b2, 'prac', /ব্যবহারিক/);
+            let hasCq = (b1.sub.parts||[]).some(pt=>pt.code==='cq'||/লিখিত|সিকিউ/.test(pt.label)) || (b2.sub.parts||[]).some(pt=>pt.code==='cq'||/লিখিত|সিকিউ/.test(pt.label));
+            let hasMcq = (b1.sub.parts||[]).some(pt=>pt.code==='mcq'||/বহুনির্বাচনী|এমসিকিউ|নৈর্ব্যক্তিক/.test(pt.label)) || (b2.sub.parts||[]).some(pt=>pt.code==='mcq'||/বহুনির্বাচনী|এমসিকিউ|নৈর্ব্যক্তিক/.test(pt.label));
+            let cqOk = !hasCq || ((cq1 + cq2) >= 47);
+            let mcqOk = !hasMcq || ((mcq1 + mcq2) >= 20);
+            let pracOk = (prac1 + prac2) >= 0;
+            jointPass = cqOk && mcqOk && pracOk && (combTot >= 67);
+          }else{
+            jointPass = combTot >= 67;
+          }
+          let combPct = combFull>0 ? (combTot/combFull)*100 : 0;
+          let g = !jointPass ? {gp:0,grade:'F'} : gradeFromPercent(combPct);
+          b1.passed=b2.passed=jointPass; b1.gp=b2.gp=g.gp; b1.grade=b2.grade=g.grade;
+        }
+      }
+      let e1Idx=subResults.findIndex(x=>x.active && /ইংরেজি\s*১ম/.test(x.sub.name));
+      let e2Idx=subResults.findIndex(x=>x.active && /ইংরেজি\s*২য়/.test(x.sub.name));
+      if(e1Idx>=0 && e2Idx>=0){
+        let e1=subResults[e1Idx], e2=subResults[e2Idx];
+        if(e1.complete && e2.complete){
+          let combTot=(e1.total||0)+(e2.total||0);
+          let combFull=(+e1.sub.full||100)+(+e2.sub.full||100);
+          let jointPass = combTot >= 67;
+          let combPct = combFull>0 ? (combTot/combFull)*100 : 0;
+          let g = !jointPass ? {gp:0,grade:'F'} : gradeFromPercent(combPct);
+          e1.passed=e2.passed=jointPass; e1.gp=e2.gp=g.gp; e1.grade=e2.grade=g.grade;
+        }
+      }
+    }
+
+    let complete = subResults.every(x=>x.complete);
+    let countableSubs = subResults.filter(x=>x.active);
+    let failed = complete && countableSubs.some(x=>!x.passed);
+
+    let total = complete ? countableSubs.reduce((acc,x)=>acc+(x.total||0),0) : null;
+    let maxTotal = countableSubs.reduce((acc,x)=>acc+(+x.sub.full||0),0);
+    let pct = (complete && maxTotal>0) ? (total/maxTotal)*100 : null;
+
+    let gpa = null, finalGrade = '—';
+    if(isSecondary && complete){
+      if(failed){
+        gpa = 0.00;
+        finalGrade = 'F';
+      }else{
+        let optSubs = subResults.filter(x=>x.active && x.sub.optional);
+        let mainSubs = subResults.filter(x=>x.active && !x.sub.optional && !x.sub.agriExempt);
+        let bonus = 0;
+        optSubs.forEach(o=>{
+          if(o.passed && o.gp > 2.00) bonus += (o.gp - 2.00);
+        });
+        let mainSum = mainSubs.reduce((a,m)=>a+(m.gp||0),0);
+        let rawGpa = mainSubs.length ? ((mainSum + bonus) / mainSubs.length) : 0;
+        gpa = Math.min(5.00, +rawGpa.toFixed(2));
+        if(gpa>=5.00) finalGrade='A+';
+        else if(gpa>=4.00) finalGrade='A';
+        else if(gpa>=3.50) finalGrade='A-';
+        else if(gpa>=3.00) finalGrade='B';
+        else if(gpa>=2.00) finalGrade='C';
+        else if(gpa>=1.00) finalGrade='D';
+        else finalGrade='F';
+      }
+    }
+
+    let status = !complete ? 'অসম্পূর্ণ' : failed ? 'অনুত্তীর্ণ' : 'উত্তীর্ণ';
+    let marksFlat = subResults.map(x=>!x.active ? '—' : (x.complete ? x.total : undefined));
+    return {...st, subResults, marks:marksFlat, complete, failed, total, pct, gpa, finalGrade, status};
+  });
+
+  let passedList = mapped.filter(r=>r.complete && !r.failed).sort((a,b)=>{
+    if(isSecondary && (b.gpa||0)!==(a.gpa||0)) return (b.gpa||0)-(a.gpa||0);
+    return (b.total||0)-(a.total||0);
+  });
+  let rank=0, lastKey=null;
+  passedList.forEach((r,idx)=>{
+    let key = isSecondary ? `${r.gpa}_${r.total}` : `${r.total}`;
+    if(key!==lastKey){ rank=idx+1; lastKey=key; }
+    r.rank = rank;
+  });
+  mapped.forEach(r=>{ if(!r.complete || r.failed) r.rank='—'; });
+
+  return mapped.sort((a,b)=>{
+    if(a.rank!=='—' && b.rank!=='—') return a.rank-b.rank || (b.total||0)-(a.total||0);
+    if(a.rank!=='—') return -1;
+    if(b.rank!=='—') return 1;
+    if(a.complete && !b.complete) return -1;
+    if(!a.complete && b.complete) return 1;
+    return String(a.roll).localeCompare(String(b.roll), undefined, {numeric:true});
+  });
+}
+
+function toggleTabDetail(){
+  showTabParts=!showTabParts;
+  document.getElementById('tabModeBtn').textContent=showTabParts?'শুধু বিষয়ের মোট ও গ্রেড':'অংশসহ দেখুন';
+  preview(active);
+}
+
+function getTabulationColumns(p){
+  let cols=[];
+  p.subjects.forEach((s,si)=>{
+    if(showTabParts && Array.isArray(s.parts) && s.parts.length){
+      s.parts.forEach((pt,pi)=>cols.push({type:'part',si,pi,label:`${s.name} (${pt.label})`}));
+    }else{
+      cols.push({type:'sub',si,label:s.name});
+    }
+  });
+  return cols;
+}
+
+function getColCellValue(r, col){
+  let sr=r.subResults?.[col.si];
+  if(!sr || !sr.active) return '—';
+  if(col.type==='part'){
+    let pt=sr.sub.parts[col.pi];
+    let k=pt.code||('p'+col.pi);
+    let v=sr.mv && typeof sr.mv==='object' ? sr.mv[k] : undefined;
+    return (v===undefined || v===null || v==='') ? '—' : bn(v);
+  }
+  return !sr.complete ? '—' : bn(sr.total);
+}
+
+function preview(id){
+  active=id;let p=get(),rs=rows(p),tcols=getTabulationColumns(p);
+  let headers=tcols.map(c=>`<th>${esc(c.label)}</th>`).join('');
+  let extraHead = p.cls>=9 ? '<th>GPA</th><th>গ্রেড</th>' : '';
+  screen('preview');
+  document.getElementById('tabModeBtn').textContent=showTabParts?'শুধু বিষয়ের মোট ও গ্রেড':'অংশসহ দেখুন';
+  document.getElementById('previewbody').innerHTML=`
+    <h2 style="text-align:center;color:var(--green)">${esc(p.school||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়')}</h2>
+    <h3 style="text-align:center">${esc(p.title)}${p.group?' · বিভাগ: '+esc(p.group):''}</h3>
+    <div class="muted screen-only" style="text-align:center">শিক্ষার্থী: ${bn(p.students.length)} জন · দেখার ধরণ: ${showTabParts?'অংশসহ':'বিষয়ের মোট'}${p.preparedBy?' · রেজাল্ট প্রস্তুতকারক শিক্ষক: '+esc(p.preparedBy):''}</div>
+    <div class="tablewrap"><table><thead><tr><th>রোল</th><th>শিক্ষার্থীর নাম</th>${headers}<th>মোট নম্বর</th>${extraHead}<th>শতকরা</th><th>অবস্থা</th><th>মেধাক্রম</th></tr></thead><tbody>${rs.map(r=>{
+      let extraCells = p.cls>=9 ? `<td>${r.gpa===null?'—':bn(r.gpa.toFixed(2))}</td><td><b>${esc(r.finalGrade)}</b></td>` : '';
+      return `<tr><td>${esc(bn(r.roll))}</td><td>${esc(r.name)}</td>${tcols.map(c=>`<td>${esc(getColCellValue(r,c))}</td>`).join('')}<td>${r.total===null?'—':bn(r.total)}</td>${extraCells}<td>${r.pct===null?'—':bn(r.pct.toFixed(2))+'%'}</td><td><span class="status ${!r.complete?'incomplete':r.failed?'fail':'complete'}">${r.status}</span></td><td>${bn(r.rank)}</td></tr>`;
+    }).join('')}</tbody></table></div>
+    <p class="muted">নবম–দশমে বোর্ড গ্রেডিং ও GPA প্রযোজ্য; ষষ্ঠ–অষ্টমে গ্রেড নেই। সকল বিষয়ের নম্বর মোট, শতকরা ও পাস-ফেলে হিসাব করা হয় এবং ফেল করা শিক্ষার্থীর মেধাক্রম থাকে না।</p>`;
+}
+
+function exportRows(order){
+  let p=get(),ranked=rows(p);
+  if(order==='merit'){
+    let pass=ranked.filter(r=>r.rank!=='—');
+    let rest=ranked.filter(r=>r.rank==='—');
+    return pass.concat(rest).map((r,i)=>({...r,exportRoll:String(i+1)}));
+  }
+  return p.students.map(st=>ranked.find(r=>String(r.roll)===String(st.roll))).filter(Boolean).map(r=>({...r,exportRoll:r.roll}));
+}
+
+function downloadCSVUTF16(text,name){let bytes=new Uint8Array(2+text.length*2);bytes[0]=0xFF;bytes[1]=0xFE;for(let i=0;i<text.length;i++){let code=text.charCodeAt(i);bytes[2+i*2]=code&255;bytes[3+i*2]=code>>8;}let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([bytes],{type:'text/csv;charset=utf-16le'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+
+function exportCSV(order){
+  let p=get(),rs=exportRows(order),tcols=getTabulationColumns(p);
+  let extraH = p.cls>=9 ? ['GPA','গ্রেড'] : [];
+  let head=['রোল','শিক্ষার্থীর নাম',...tcols.map(c=>c.label),'মোট নম্বর',...extraH,'শতকরা','অবস্থা','মেধাক্রম'];
+  let data=[head,...rs.map(r=>{
+    let extraD = p.cls>=9 ? [r.gpa===null?'':r.gpa.toFixed(2), r.finalGrade] : [];
+    return [r.exportRoll,r.name,...tcols.map(c=>en(getColCellValue(r,c))),r.total??'',...extraD,r.pct===null?'':r.pct.toFixed(2)+'%',r.status,r.rank];
+  })];
+  let txt=data.map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
+  downloadCSVUTF16(txt,order==='merit'?'মেধাক্রম_অনুযায়ী_ফলাফল.csv':'বর্তমান_রোল_অনুযায়ী_ফলাফল.csv');
+}
+
+function printResult(order){
+  let p=get(),rs=exportRows(order),tcols=getTabulationColumns(p);
+  let title=order==='merit'?'মেধাক্রম অনুযায়ী':'বর্তমান রোল অনুযায়ী';
+  let headers=tcols.map(c=>`<th>${esc(c.label)}</th>`).join('');
+  let extraH = p.cls>=9 ? '<th>GPA</th><th>গ্রেড</th>' : '';
+  let body=rs.map(r=>{
+    let extraD = p.cls>=9 ? `<td>${r.gpa===null?'—':bn(r.gpa.toFixed(2))}</td><td>${esc(r.finalGrade)}</td>` : '';
+    return `<tr><td>${esc(bn(r.exportRoll))}</td><td>${esc(r.name)}</td>${tcols.map(c=>`<td>${esc(getColCellValue(r,c))}</td>`).join('')}<td>${r.total===null?'—':bn(r.total)}</td>${extraD}<td>${r.pct===null?'—':bn(r.pct.toFixed(2))+'%'}</td><td>${r.status}</td><td>${bn(r.rank)}</td></tr>`;
+  }).join('');
+  let html=`<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(p.title)} - ${title}</title><style>
+  @page{size:landscape;margin:9mm}*{box-sizing:border-box}body{font-family:"Noto Sans Bengali","Hind Siliguri",Arial,sans-serif;color:#18251e;margin:0;padding:10px}h2,h3,p{text-align:center;margin:4px 0}h2{font-size:19px}h3{font-size:15px}p{font-size:11px}.hint{text-align:center;font-size:10px;margin:8px 0 12px}table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:9px}th,td{border:1px solid #8b9b90;padding:5px 3px;text-align:center;vertical-align:middle;overflow-wrap:anywhere;word-break:normal}th{background:#e6eee8;font-weight:700;white-space:normal;line-height:1.45}tbody tr:nth-child(odd){background:#f0f5f1}tbody tr:nth-child(even){background:#fff}td:nth-child(2){text-align:left;padding-left:5px}thead{display:table-header-group}tr{break-inside:avoid;page-break-inside:avoid}
+  </style></head><body><h2>${esc(p.school||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়')}</h2><h3>${esc(p.title)}</h3><p>${title}</p><div class="hint">মোট শিক্ষার্থী: ${bn(rs.length)} জন</div><table><thead><tr><th>রোল</th><th>শিক্ষার্থীর নাম</th>${headers}<th>মোট নম্বর</th>${extraH}<th>শতকরা</th><th>অবস্থা</th><th>মেধাক্রম</th></tr></thead><tbody>${body}</tbody></table></body></html>`;
+  document.getElementById('modalroot').innerHTML=`<div class="modal"><div class="modalbox printbox"><h3>ট্যাবুলেশন শিট</h3><p class="muted">প্রিভিউ দেখা যাবে। PDF পেতে নিচের বোতামে চাপ দিয়ে প্রিন্ট অপশন থেকে “Save as PDF” নির্বাচন করুন।</p><iframe id="printframe" title="ট্যাবুলেশন শিট প্রিভিউ" style="width:100%;height:58vh;border:1px solid #dce5df;border-radius:9px;background:#fff"></iframe><div class="actions" style="justify-content:center"><button class="btn" onclick="printTabulation()">PDF সংরক্ষণ / প্রিন্ট</button><button class="btn light" onclick="closeModal()">বন্ধ করুন</button></div></div></div>`;
+  document.getElementById('printframe').srcdoc=html;
+}
+
+function printTabulation(){
+  let frame=document.getElementById('printframe');
+  if(!frame || !frame.contentWindow){alert('ট্যাবুলেশন শিট প্রিভিউ প্রস্তুত হয়নি।');return;}
+  try{frame.contentWindow.focus();frame.contentWindow.print();}
+  catch(e){alert('প্রিন্ট শুরু করা যায়নি।');}
+}
+
+let msModalMode = 'all';
+let selectedIndividualRolls = new Set();
+
+function buildMarksheetDocHTML(p, list){
+  let sheets = list.map((r,idx)=>`<div class="${idx<list.length-1?'pagebreak':''}">${buildSingleMarksheetHTML(p,r)}</div>`).join('');
+  return `<!doctype html><html lang="bn"><head><meta charset="utf-8"><title>মার্কশিট</title><style>
+  @page{size:A4 portrait;margin:8mm}
+  *{box-sizing:border-box}html,body{margin:0;padding:0;background:#fff;color:#17212b;font-family:"Noto Sans Bengali","Hind Siliguri",Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet{width:194mm;min-height:280mm;margin:0 auto;padding:8mm 9mm;border:3px double #263d59;position:relative;background:#fff;overflow:hidden}
+  .sheet:before{content:"";position:absolute;inset:2.2mm;border:1px solid #9ba9b8;pointer-events:none}
+  .inner{position:relative;z-index:1}
+  .pagebreak{page-break-after:always;break-after:page}
+  .topseal{width:17mm;height:17mm;border:1.5px solid #263d59;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 2mm;color:#263d59;font-weight:800;font-size:11px;line-height:1.1;text-align:center}
+  .mhead{text-align:center;padding:0 4mm 3mm;border-bottom:1.5px solid #263d59;margin-bottom:3.5mm}
+  .schoolname{font-size:22px;line-height:1.3;font-weight:800;color:#172f4d;margin:0 0 1mm}
+  .msub{font-size:12px;color:#34465b;margin:0 0 2mm}
+  .mtitle{display:inline-block;padding:1.5mm 9mm;border:1px solid #263d59;color:#172f4d;font-size:15px;font-weight:800;letter-spacing:.2px;background:#f3f6f9}
+  .docmeta{display:flex;justify-content:space-between;gap:5mm;font-size:10px;margin:0 1mm 2.5mm;color:#34465b}
+  .meta{display:grid;grid-template-columns:1.4fr .9fr;gap:0 8mm;margin:0 0 3.5mm;padding:2.5mm 3mm;border:1px solid #9ba9b8;background:#fbfcfd;font-size:12px}
+  .meta div{padding:1.4mm 0;border-bottom:1px dotted #c5ced7}
+  .meta div:nth-last-child(-n+2){border-bottom:0}
+  .meta b{color:#172f4d}
+  table{width:100%;border-collapse:collapse;font-size:11px;table-layout:auto}
+  th,td{border:1px solid #7f8c99;padding:1.7mm 1.5mm;text-align:center;line-height:1.25}
+  th{background:#e9eef4;color:#172f4d;font-weight:800}
+  td:first-child,th:first-child{text-align:left;padding-left:2.5mm}
+  tbody tr:nth-child(even){background:#f8fafc}
+  .totalrow td{background:#edf1f5;font-weight:800;color:#172f4d}
+  .summary{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;margin-top:3.5mm}
+  .sumitem{border:1px solid #9ba9b8;background:#fbfcfd;padding:2mm 2.5mm;font-size:11px;text-align:center}
+  .sumitem b{display:block;color:#344b66;font-size:9.5px;margin-bottom:.7mm}
+  .gradebox{margin-top:3.5mm;display:flex;align-items:flex-start;gap:3mm}
+  .gradebox h4{font-size:10px;color:#172f4d;margin:0 0 1.5mm;text-align:center}
+  .gradetable{width:100%;font-size:9px}
+  .gradetable th,.gradetable td{padding:1mm 2mm;text-align:center}
+  .gradewrap{width:100%;border:1px solid #9ba9b8;padding:2mm;background:#fff}
+  .signatures{display:grid;grid-template-columns:1fr 1fr;gap:35mm;margin:11mm 10mm 0;text-align:center;page-break-inside:avoid}
+  .sign{font-size:11px;color:#263442}
+  .signline{height:10mm;border-bottom:1px solid #344252;margin-bottom:1.5mm}
+  .signname{font-weight:700;min-height:4mm;color:#172f4d}
+  .signtitle{font-size:10px;font-weight:700}
+  .incnote{color:#694b16;background:#fff9e9;border:1px solid #e5d5a9;padding:1.5mm 2mm;font-size:10px;margin-top:2mm}
+  .sheet{width:194mm;min-height:280mm;padding:7mm 8mm;border:5px double #17365d;outline:1px solid #b99a55;outline-offset:-7px;background:#fffdf7}
+  .sheet:before{inset:2.5mm;border:1px solid #b99a55}
+  .mhead{border:0;margin:0 0 4mm;padding:0 2mm 2mm}
+  .topseal{width:23mm;height:23mm;border:0;border-radius:0;margin:0 auto 2mm;background:center/contain no-repeat;color:transparent;font-size:0}
+  .schoolname{font-size:25px;line-height:1.25;color:#17365d;margin:0 0 1mm}
+  .msub{font-size:12px;margin:0 0 1mm;color:#17212b}
+  .founded{font-size:10px;color:#44566b;margin:0 0 2mm}
+  .mtitle{background:#17365d;color:#fff;border:0;border-radius:3px;padding:1.5mm 13mm}
+  .docmeta{font-size:12px;margin:0 1mm 2mm}
+  .meta{border:0;background:transparent;padding:0 1mm;margin-bottom:3mm;grid-template-columns:1.2fr .8fr;font-size:12px}
+  .meta div{border-bottom:1px solid #c5cbd1;padding:1.5mm 0}
+  .content-layout{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,.9fr);gap:4mm;align-items:start}
+  .marks-table th{background:#17365d;color:#fff}.marks-table td{padding:2mm 1.3mm}.marks-table tbody tr:nth-child(even){background:#f7f0df}
+  .side-panel{border:1.5px solid #17365d;margin-bottom:3mm}.side-title{background:#17365d;color:white;text-align:center;padding:1.8mm;font-size:11px;font-weight:800}
+  .summary{display:block;margin:0;padding:2mm}.sumitem{display:flex;justify-content:space-between;text-align:left;border:0;border-bottom:1px solid #d5d5d5;background:transparent;padding:1.6mm 0}.sumitem b{font-size:10px;margin:0}.sumitem span{font-weight:800}
+  .gradebox{margin:0;display:block}.gradewrap{border:0;padding:1.5mm}.gradetable{font-size:8px}.gradetable th,.gradetable td{padding:.8mm}
+  .signatures{margin:28mm 4mm 0;gap:25mm}.signline{height:13mm;border:0;border-bottom:1px dotted #526170}.signimg{height:13mm;display:flex;align-items:end;justify-content:center}.signimg img{max-height:12mm;max-width:45mm;object-fit:contain}.signname{font-size:11px}
+  @media screen{body{background:#edf1f5;padding:12px}.sheet{margin:0 auto 14px;box-shadow:0 2px 10px #00000012}}
+  @media print{body{background:#fff;padding:0}.sheet{margin:0;box-shadow:none;break-inside:avoid}.pagebreak{page-break-after:always;break-after:page}}
+  </style></head><body>${sheets}</body></html>`;
+}
+
+function downloadMarksheetHTML(p, list, filename){
+  let htmlDoc = buildMarksheetDocHTML(p, list);
+  let blob = new Blob([htmlDoc], {type:'text/html;charset=utf-8'});
+  let url = URL.createObjectURL(blob);
+  let a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(url), 1500);
+}
+
+function openMarksheetModal(){
+  let p=get(),rs=rows(p);
+  msModalMode = 'all'; msDesign='board'; msPrincipalName=''; msTeacherName='';
+  if(!rs.length){toast('কোনো শিক্ষার্থীর ফলাফল পাওয়া যায়নি।');return;}
+  document.getElementById('modalroot').innerHTML=`<div class="modal"><div class="modalbox printbox"><h3>সকলের মার্কশিট একসাথে</h3><p class="muted">প্রতি পাতায় একজন শিক্ষার্থীর A4 মার্কশিট। বোর্ডের একাডেমিক ট্রান্সক্রিপ্টের বিন্যাসে প্রিভিউ। স্বাক্ষরের জন্য নাম চাইলে দিতে পারবেন।</p>
+    <div class="ms-options no-print">
+      <div><label>মার্কশিটের ধরন</label><select id="msDesign" onchange="updateMarksheetOptions()"><option value="board">বোর্ড-অনুপ্রাণিত একাডেমিক ট্রান্সক্রিপ্ট</option></select></div>
+      <div><label>প্রধান শিক্ষকের নাম (ঐচ্ছিক)</label><input id="msPrincipalName" type="text" placeholder="খালি রাখলে নাম থাকবে না" oninput="updateMarksheetOptions(false)"></div>
+      <div><label>শ্রেণিশিক্ষকের নাম (ঐচ্ছিক)</label><input id="msTeacherName" type="text" placeholder="খালি রাখলে নাম থাকবে না" oninput="updateMarksheetOptions(false)"></div>
+    </div><div id="msWarn" class="warnbox hidden"></div><iframe id="msframe" title="সকলের মার্কশিট প্রিভিউ" style="width:100%;height:54vh;border:1px solid #dce5df;border-radius:9px;background:#fff;margin-top:10px"></iframe><div class="actions" style="justify-content:center"><button class="btn" onclick="downloadAllMarksheets()">সবার মার্কশিট ডাউনলোড</button><button class="btn light" onclick="printMarksheetFrame()">PDF / প্রিন্ট</button><button class="btn light" onclick="closeModal()">বন্ধ করুন</button></div></div></div>`;
+  renderAllMarksheetsPreview();
+}
+
+function updateMarksheetOptions(){
+  const d=document.getElementById('msDesign'),p=document.getElementById('msPrincipalName'),t=document.getElementById('msTeacherName');
+  if(d)msDesign=d.value;
+  if(p)msPrincipalName=p.value.trim();
+  if(t)msTeacherName=t.value.trim();
+  if(msModalMode==='all')renderAllMarksheetsPreview(); else renderMarksheetPreview();
+}
+
+function renderAllMarksheetsPreview(){
+  let p=get(),rs=rows(p);
+  let incCount = rs.filter(r=>!r.complete).length;
+  let warn=document.getElementById('msWarn');
+  if(warn){
+    if(incCount>0){
+      warn.classList.remove('hidden');
+      warn.textContent=`সতর্কতা: ${bn(incCount)} জন শিক্ষার্থীর নম্বর এন্ট্রি অসম্পূর্ণ রয়েছে। অসম্পূর্ণ ঘরে "—" দেখানো হয়েছে।`;
+    }else{
+      warn.classList.add('hidden');
+    }
+  }
+  let frame=document.getElementById('msframe');
+  if(frame) frame.srcdoc = buildMarksheetDocHTML(p, rs);
+}
+
+function downloadAllMarksheets(){
+  let p=get(),rs=rows(p);
+  if(!rs.length){toast('কোনো মার্কশিট নেই।');return;}
+  downloadMarksheetHTML(p, rs, 'সকলের_মার্কশিট.html');
+  toast('সকলের মার্কশিট ডাউনলোড শুরু হয়েছে।');
+}
+
+function openIndividualMarksheetModal(){
+  let p=get(),rs=rows(p);
+  msModalMode = 'individual'; msDesign='board'; msPrincipalName=''; msTeacherName='';
+  if(!rs.length){toast('কোনো শিক্ষার্থী পাওয়া যায়নি।');return;}
+  selectedIndividualRolls = new Set([String(rs[0].roll)]);
+  let opts=`<option value="single">একজন শিক্ষার্থীর মার্কশিট</option><option value="multi">একাধিক শিক্ষার্থী সিলেক্ট করে</option>`;
+  let checks = rs.map(r=>`<label style="display:flex;align-items:center;gap:7px;margin:5px 0;font-weight:500;cursor:pointer"><input type="checkbox" class="ms-multi-chk" value="${esc(String(r.roll))}" ${selectedIndividualRolls.has(String(r.roll))?'checked':''} onchange="toggleMultiRollSelection(this.value,this.checked)" style="width:auto"><span><b>${esc(bn(r.roll))}</b> — ${esc(r.name)} (${esc(r.status)})</span></label>`).join('');
+  let singleOpts = rs.map(r=>`<option value="${esc(String(r.roll))}">${esc(bn(r.roll))} — ${esc(r.name)} (${esc(r.status)})</option>`).join('');
+
+  document.getElementById('modalroot').innerHTML=`<div class="modal"><div class="modalbox printbox">
+    <h3>ইন্ডিভিজুয়াল মার্কশিট ডাউনলোড করুন</h3>
+    <p class="muted">একজন বা একাধিক শিক্ষার্থীর A4 মার্কশিট। বোর্ড-অনুপ্রাণিত বিন্যাসে প্রিভিউ। স্বাক্ষরের জন্য নাম চাইলে দিতে পারবেন।</p>
+    <div class="ms-options no-print">
+      <div><label>মার্কশিটের ধরন</label><select id="msDesign" onchange="updateMarksheetOptions()"><option value="board">বোর্ড-অনুপ্রাণিত একাডেমিক ট্রান্সক্রিপ্ট</option></select></div>
+      <div><label>প্রধান শিক্ষকের নাম (ঐচ্ছিক)</label><input id="msPrincipalName" type="text" placeholder="খালি রাখলে নাম থাকবে না" oninput="updateMarksheetOptions(false)"></div>
+      <div><label>শ্রেণিশিক্ষকের নাম (ঐচ্ছিক)</label><input id="msTeacherName" type="text" placeholder="খালি রাখলে নাম থাকবে না" oninput="updateMarksheetOptions(false)"></div>
+    </div>
+    <label>নির্বাচনের ধরন</label>
+    <select id="indSelectMode" onchange="changeIndividualMode()">${opts}</select>
+    <div id="indSingleBox"><label>শিক্ষার্থী নির্বাচন</label><select id="msSelect" onchange="renderMarksheetPreview()">${singleOpts}</select></div>
+    <div id="indMultiBox" class="hidden">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap">
+        <label style="margin:0">একাধিক শিক্ষার্থী সিলেক্ট করুন (<span id="indSelCount">${bn(selectedIndividualRolls.size)}</span> জন)</label>
+        <div style="display:flex;gap:6px">
+          <button type="button" class="btn light" style="padding:5px 9px;font-size:12px" onclick="setAllMultiRolls(true)">সব সিলেক্ট</button>
+          <button type="button" class="btn light" style="padding:5px 9px;font-size:12px" onclick="setAllMultiRolls(false)">সব আনসিলেক্ট</button>
+        </div>
+      </div>
+      <div style="max-height:150px;overflow:auto;border:1px solid var(--line);border-radius:9px;padding:8px 10px;margin-top:6px;background:#fbfdfb">${checks}</div>
+    </div>
+    <div id="msWarn" class="warnbox hidden"></div>
+    <iframe id="msframe" title="ইন্ডিভিজুয়াল মার্কশিট প্রিভিউ" style="width:100%;height:48vh;border:1px solid #dce5df;border-radius:9px;background:#fff;margin-top:10px"></iframe>
+    <div class="actions" style="justify-content:center">
+      <button class="btn" onclick="downloadSelectedIndividualMarksheets()">মার্কশিট ডাউনলোড করুন</button>
+      <button class="btn light" onclick="printMarksheetFrame()">PDF / প্রিন্ট</button>
+      <button class="btn light" onclick="closeModal()">বন্ধ করুন</button>
+    </div>
+  </div></div>`;
+  renderMarksheetPreview();
+}
+
+function changeIndividualMode(){
+  let modeEl = document.getElementById('indSelectMode');
+  let isMulti = modeEl && modeEl.value === 'multi';
+  document.getElementById('indSingleBox').classList.toggle('hidden', isMulti);
+  document.getElementById('indMultiBox').classList.toggle('hidden', !isMulti);
+  renderMarksheetPreview();
+}
+
+function toggleMultiRollSelection(rollStr, checked){
+  if(checked) selectedIndividualRolls.add(String(rollStr));
+  else selectedIndividualRolls.delete(String(rollStr));
+  let cnt = document.getElementById('indSelCount');
+  if(cnt) cnt.textContent = bn(selectedIndividualRolls.size);
+  renderMarksheetPreview();
+}
+
+function setAllMultiRolls(selectAll){
+  let p=get(),rs=rows(p);
+  selectedIndividualRolls = new Set(selectAll ? rs.map(r=>String(r.roll)) : []);
+  document.querySelectorAll('.ms-multi-chk').forEach(chk=>{chk.checked = selectAll;});
+  let cnt = document.getElementById('indSelCount');
+  if(cnt) cnt.textContent = bn(selectedIndividualRolls.size);
+  renderMarksheetPreview();
+}
+
+function getTargetIndividualStudents(){
+  let p=get(),rs=rows(p);
+  let modeEl = document.getElementById('indSelectMode');
+  if(modeEl && modeEl.value === 'multi'){
+    return rs.filter(r=>selectedIndividualRolls.has(String(r.roll)));
+  }
+  let sel = document.getElementById('msSelect');
+  let val = sel ? sel.value : (rs[0] ? String(rs[0].roll) : '');
+  return rs.filter(r=>String(r.roll)===String(val));
+}
+
+function downloadSelectedIndividualMarksheets(){
+  let p=get(),list=getTargetIndividualStudents();
+  if(!list.length){
+    toast('অনুগ্রহ করে অন্তত একজন শিক্ষার্থী সিলেক্ট করুন।');
+    return;
+  }
+  let fname = list.length === 1 ? `মার্কশিট_রোল_${en(list[0].roll)}.html` : `নির্বাচিত_${list.length}_জনের_মার্কশিট.html`;
+  downloadMarksheetHTML(p, list, fname);
+  toast(`${bn(list.length)} জনের মার্কশিট ডাউনলোড শুরু হয়েছে।`);
+}
+
+function buildSingleMarksheetHTML(p, r){
+  let isSec = p.cls >= 9;
+  let clsName = ['','','','','','','ষষ্ঠ','সপ্তম','অষ্টম','নবম','দশম'][p.cls] || bn(p.cls);
+  let rowsHtml = r.subResults.map((sr,rowIndex)=>{
+    if(!sr.active) return '';
+    let s=sr.sub, wWritten='—', wMcq='—', wPrac='—';
+    if(Array.isArray(s.parts)&&s.parts.length){
+      s.parts.forEach((pt,idx)=>{
+        let k=pt.code||('p'+idx);
+        let val=(sr.mv && typeof sr.mv==='object' && sr.mv[k]!==undefined)?bn(sr.mv[k]):'—';
+        if(/লিখিত/.test(pt.label) || pt.code==='cq') wWritten=val;
+        else if(/বহুনির্বাচনী|নৈর্ব্যক্তিক/.test(pt.label) || pt.code==='mcq') wMcq=val;
+        else if(/ব্যবহারিক/.test(pt.label) || pt.code==='prac') wPrac=val;
+      });
+    }else wWritten = sr.complete ? bn(sr.total) : '—';
+    let total=sr.complete?bn(sr.total):'—';
+    if(isSec){
+      return `<tr><td>${bn(rowIndex+1)}</td><td>${esc(s.name)}${s.optional?' <small>(ঐচ্ছিক)</small>':''}</td><td>${esc(wWritten)}</td><td>${esc(wMcq)}</td><td>${esc(wPrac)}</td><td><b>${esc(total)}</b></td><td>${sr.complete?bn((sr.gp||0).toFixed(2)):'—'}</td><td><b>${esc(sr.grade)}</b></td></tr>`;
+    }
+    let grade=sr.complete?(sr.passed?gradeFromPercent((sr.total/(+s.full||100))*100).grade:'F'):'—';
+    return `<tr><td>${bn(rowIndex+1)}</td><td>${esc(s.name)}${s.optional?' <small>(ঐচ্ছিক)</small>':''}</td><td><b>${esc(total)}</b></td><td><b>${esc(grade)}</b></td><td>${!sr.complete?'অসম্পূর্ণ':(sr.passed?'উত্তীর্ণ':'অনুত্তীর্ণ')}</td></tr>`;
+  }).join('');
+  let theadHtml = isSec
+    ? `<tr><th>ক্রম</th><th>বিষয়ের নাম</th><th>লিখিত</th><th>বহুনির্বাচনী</th><th>ব্যবহারিক</th><th>প্রাপ্ত নম্বর</th><th>গ্রেড পয়েন্ট</th><th>লেটার গ্রেড</th></tr>`
+    : `<tr><th>ক্রম</th><th>বিষয়ের নাম</th><th>প্রাপ্ত নম্বর</th><th>গ্রেড</th><th>ফলাফল</th></tr>`;
+  let summaryItems = isSec ? [
+    ['মোট নম্বর',r.total===null?'—':bn(r.total)],['GPA',r.gpa===null?'—':bn(r.gpa.toFixed(2))],['চূড়ান্ত গ্রেড',r.finalGrade],['শতকরা',r.pct===null?'—':bn(r.pct.toFixed(2))+'%'],['ফলাফল',r.status],['মেধাক্রম',bn(r.rank)]
+  ] : [
+    ['মোট নম্বর',r.total===null?'—':bn(r.total)],['শতকরা',r.pct===null?'—':bn(r.pct.toFixed(2))+'%'],['ফলাফল',r.status],['মেধাক্রম',bn(r.rank)]
+  ];
+  let summaryHtml=`<div class="summary">${summaryItems.map(x=>`<div class="sumitem"><b>${x[0]}</b>${esc(String(x[1]))}</div>`).join('')}</div>`;
+  let gradeScale=`<div class="side-panel"><div class="side-title">গ্রেডিং পদ্ধতি</div><div class="gradebox"><div class="gradewrap"><table class="gradetable"><thead><tr><th>নম্বরের পরিসর</th><th>লেটার গ্রেড</th><th>গ্রেড পয়েন্ট</th></tr></thead><tbody>
+    <tr><td>৮০–১০০</td><td>A+</td><td>৫.০০</td></tr><tr><td>৭০–৭৯</td><td>A</td><td>৪.০০</td></tr><tr><td>৬০–৬৯</td><td>A−</td><td>৩.৫০</td></tr><tr><td>৫০–৫৯</td><td>B</td><td>৩.০০</td></tr><tr><td>৪০–৪৯</td><td>C</td><td>২.০০</td></tr><tr><td>৩৩–৩৯</td><td>D</td><td>১.০০</td></tr><tr><td>০–৩২</td><td>F</td><td>০.০০</td></tr>
+    </tbody></table></div></div></div>`;
+  let incNote=!r.complete?`<p class="incnote">সতর্কতা: এই শিক্ষার্থীর সকল বিষয়ের নম্বর এন্ট্রি সম্পন্ন হয়নি।</p>`:'';
+  let design='board';
+  const logo=brand.logo?`<img src="${brand.logo}" style="width:100%;height:100%;object-fit:contain">`:'';
+  const teacherName=msTeacherName||brand.teacherName||'', principalName=msPrincipalName||brand.principalName||'';
+  const sigTeacher=brand.teacherSig?`<img src="${brand.teacherSig}" alt="">`:'';
+  const sigPrincipal=brand.principalSig?`<img src="${brand.principalSig}" alt="">`:'';
+  let summarySide=`<div class="side-panel"><div class="side-title">ফলাফল</div><div class="summary">${summaryItems.map(x=>`<div class="sumitem"><b>${x[0]}</b><span>${esc(String(x[1]))}</span></div>`).join('')}</div></div>`;
+  return `<div class="sheet ${design}"><div class="inner">
+    <div class="mhead"><div class="topseal">${logo}</div><h2 class="schoolname">${esc(brand.schoolName||p.school||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়')}</h2><p class="founded">${esc(brand.founded||'স্থাপিত — ১৯৭১')}</p><div class="mtitle">একাডেমিক ট্রান্সক্রিপ্ট</div><p class="msub">${esc(p.exam)} — ${esc(bn(p.year))}</p></div>
+    <div class="meta"><div><b>শিক্ষার্থীর নাম:</b> ${esc(r.name)}</div><div><b>রোল নম্বর:</b> ${esc(bn(r.roll))}</div><div><b>শ্রেণি:</b> ${esc(clsName)}</div><div><b>শিক্ষাবর্ষ:</b> ${esc(bn(p.year))}</div></div>
+    <div class="content-layout"><div><table class="marks-table"><thead>${theadHtml}</thead><tbody>${rowsHtml}</tbody></table><div style="font-size:10px;margin-top:6mm">তারিখ: ....................................</div></div><aside>${gradeScale}${summarySide}</aside></div>
+    ${incNote}
+    <div class="signatures"><div class="sign"><div class="signimg">${sigPrincipal}</div><div class="signline"></div><div class="signname">${esc(principalName)}</div><div class="signtitle">প্রধান শিক্ষকের স্বাক্ষর</div><div style="font-size:9px">${esc(brand.schoolName||p.school||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়')}</div></div><div class="sign"><div class="signimg">${sigTeacher}</div><div class="signline"></div><div class="signname">${esc(teacherName)}</div><div class="signtitle">শ্রেণি শিক্ষকের স্বাক্ষর</div></div></div>
+  </div></div>`;
+}
+
+function renderMarksheetPreview(){
+  let p=get(),list=getTargetIndividualStudents();
+  let incCount = list.filter(r=>!r.complete).length;
+  let warn=document.getElementById('msWarn');
+  if(warn){
+    if(incCount>0){
+      warn.classList.remove('hidden');
+      warn.textContent=`সতর্কতা: ${bn(incCount)} জন শিক্ষার্থীর নম্বর এন্ট্রি অসম্পূর্ণ রয়েছে। অসম্পূর্ণ ঘরে "—" দেখানো হয়েছে।`;
+    }else{
+      warn.classList.add('hidden');
+    }
+  }
+  let frame=document.getElementById('msframe');
+  if(frame) frame.srcdoc = buildMarksheetDocHTML(p, list);
+}
+
+function printMarksheetFrame(){
+  let frame=document.getElementById('msframe');
+  if(!frame||!frame.contentWindow){alert('মার্কশিট প্রিভিউ প্রস্তুত হয়নি।');return;}
+  try{frame.contentWindow.focus();frame.contentWindow.print();}catch(e){alert('প্রিন্ট শুরু করা যায়নি।');}
+}
+
+function exportTransfer(){
+  let p=get();
+  let data={
+    format:'DHUMGHAT_RESULT_TRANSFER',
+    version:2,
+    exportedAt:new Date().toISOString(),
+    project:{school:p.school||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়',cls:p.cls,group:p.group||'',exam:p.exam,year:p.year,title:p.title},
+    students:p.students,
+    subjects:p.subjects.map(s=>({name:s.name,full:s.full,pass:s.pass,optional:!!s.optional,agriExempt:!!s.agriExempt,parts:s.parts||null,marks:s.marks||{}}))
+  };
+  download(JSON.stringify(data,null,2),'ফলাফল_স্থানান্তর.json','application/json');
+}
+
+function validateTransfer(d){
+  if(!d||d.format!=='DHUMGHAT_RESULT_TRANSFER'||![1,2].includes(d.version)||!d.project||!Array.isArray(d.students)||!Array.isArray(d.subjects)||!d.students.length||!d.subjects.length)throw Error('ফাইলের কাঠামো বা সংস্করণ সঠিক নয়');
+  if(d.students.some(x=>!x||x.roll===undefined||!String(x.name||'').trim()))throw Error('শিক্ষার্থীর রোল/নাম অসম্পূর্ণ');
+  if(d.subjects.some(x=>!x||!String(x.name||'').trim()||!x.marks||typeof x.marks!=='object'))throw Error('বিষয়ের তথ্য অসম্পূর্ণ');
+}
+
+function showTransferPreview(d,mode){
+  pendingTransfer=d;
+  let nmarks=d.subjects.reduce((a,s)=>a+Object.keys(s.marks||{}).length,0);
+  let html=`<h3>ফলাফল স্থানান্তরের প্রাকদর্শন</h3><p><b>প্রতিষ্ঠান:</b> ${esc(d.project.school||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়')}</p><p><b>শ্রেণি:</b> ${esc(bn(d.project.cls))} · <b>বিভাগ:</b> ${esc(d.project.group||'প্রযোজ্য নয়')}</p><p><b>পরীক্ষা:</b> ${esc(d.project.exam)} · <b>শিক্ষাবর্ষ:</b> ${esc(bn(d.project.year||''))}</p><p><b>শিক্ষার্থী:</b> ${bn(d.students.length)} জন · <b>বিষয়:</b> ${bn(d.subjects.length)}টি · <b>এন্ট্রি করা নম্বর:</b> ${bn(nmarks)}টি</p><h4>বিষয় ও নম্বর বণ্টন</h4><div class="tablewrap"><table><tr><th>বিষয়</th><th>পূর্ণমান</th><th>পাস</th><th>ঐচ্ছিক</th><th>নম্বর এন্ট্রি</th></tr>${d.subjects.map(s=>`<tr><td>${esc(s.name)}</td><td>${bn(s.full)}</td><td>${bn(s.pass)}</td><td>${s.optional?'হ্যাঁ':'না'}</td><td>${bn(Object.keys(s.marks||{}).length)}</td></tr>`).join('')}</table></div><h4>শিক্ষার্থী তালিকা (প্রথম ১০ জন)</h4><div class="tablewrap"><table><tr><th>রোল</th><th>নাম</th></tr>${d.students.slice(0,10).map(x=>`<tr><td>${esc(bn(x.roll))}</td><td>${esc(x.name)}</td></tr>`).join('')}</table></div>${mode==='merge'?'<p class="notice">মিল পাওয়া শিক্ষার্থীর নম্বর ও ঐচ্ছিক বিষয় যুক্ত হবে। একই বিষয়ের নম্বর আগে থেকেই থাকলে বর্তমান নম্বর অক্ষুণ্ণ থাকবে এবং সংঘর্ষের রিপোর্ট দেখানো হবে।</p>':'<p class="notice">নিশ্চিত করলে এই তথ্য দিয়ে নতুন পরীক্ষা তৈরি হবে। ঐচ্ছিক বিষয়সহ সব তথ্য বহাল থাকবে।</p>'}`;
+  document.getElementById('modalroot').innerHTML=`<div class="modal"><div class="modalbox">${html}<div class="actions"><button class="btn" onclick="confirmTransfer('${mode}')">${mode==='merge'?'মিলিয়ে যুক্ত করুন':'ইমপোর্ট নিশ্চিত করুন'}</button><button class="btn light" onclick="closeModal()">বাতিল</button></div></div></div>`;
+}
+
+function closeModal(){document.getElementById('modalroot').innerHTML=''}
+
+function confirmTransfer(mode){
+  let d=pendingTransfer;if(!d)return;pendingTransfer=null;closeModal();
+  if(mode==='new'){
+    importedTransfer=d;
+    if(d.project.school) document.getElementById('schoolName').value=d.project.school;
+    document.getElementById('cls').value=String(d.project.cls);
+    document.getElementById('grp').value=d.project.group||'সাধারণ';
+    defaults();
+    document.getElementById('exam').value=d.project.exam||'';
+    document.getElementById('year').value=bn(d.project.year||'');
+    kids=d.students.map(x=>({...x,optSubjects:Array.isArray(x.optSubjects)?[...x.optSubjects]:[]}));
+    draft=d.subjects.map(x=>({name:x.name,full:+x.full,pass:+x.pass,optional:!!x.optional,agriExempt:!!x.agriExempt,parts:Array.isArray(x.parts)?x.parts.map(pt=>({...pt})):null}));
+    renderSubs();
+    document.getElementById('fileinfo').textContent=`স্থানান্তর ফাইল থেকে ${bn(kids.length)} জন শিক্ষার্থী ও ${bn(d.subjects.length)}টি বিষয় প্রস্তুত।`;
+    toast('ইমপোর্টের তথ্য প্রস্তুত। সংরক্ষণ ও পরবর্তী ধাপ চাপুন।');
+    
+    return;
+  }
+  let p=get(),added=0,conflicts=0,unmatched=0,subjectMismatch=0;
+  for(const incoming of d.students){
+    let target=p.students.find(x=>String(en(x.roll)).trim()===String(en(incoming.roll)).trim()&&String(x.name).trim()===String(incoming.name).trim());
+    if(!target){unmatched++;continue;}
+    if(Array.isArray(incoming.optSubjects)&&incoming.optSubjects.length){
+      target.optSubjects=[...new Set([...(target.optSubjects||[]),...incoming.optSubjects])];
+    }
+    for(const ins of d.subjects){
+      let sub=p.subjects.find(x=>x.name===ins.name&&+x.full===+ins.full&&+x.pass===+ins.pass);
+      if(!sub){subjectMismatch++;continue;}
+      let val=ins.marks?.[incoming.roll];
+      if(val===undefined)val=ins.marks?.[String(incoming.roll)];
+      if(val===undefined)continue;
+      let norm=normalizeMarkEntry(val,sub);
+      if(norm===null)continue;
+      let key=target.roll;
+      if(sub.marks[key]===undefined){sub.marks[key]=norm;added++;}
+      else if(JSON.stringify(sub.marks[key])!==JSON.stringify(norm)){conflicts++;}
+    }
+  }
+  save();openEntry(p.id);
+  alert(`ফলাফল যুক্ত করা সম্পন্ন।\nনতুন নম্বর যুক্ত: ${bn(added)}টি\nভিন্ন নম্বরের সংঘর্ষ (বর্তমান নম্বর রাখা হয়েছে): ${bn(conflicts)}টি\nমিল না পাওয়া শিক্ষার্থী: ${bn(unmatched)} জন\nমিল না পাওয়া বিষয়/নম্বর বণ্টন: ${bn(subjectMismatch)}টি`);
+  
+}
+
+function render(){let box=document.getElementById('projects'),empty=document.getElementById('empty');if(!box||!empty)return;empty.style.display=db.projects.length?'none':'block';box.innerHTML=db.projects.map(p=>`<div class="card">
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:6px">
+    <h3 style="margin:0">${esc(p.title)}</h3>
+    <button type="button" class="btn" style="padding:7px 11px;font-size:12.5px;white-space:nowrap" onclick="openAddPinModal('${p.id}')">পিন অ্যাড করুন</button>
+  </div>
+  <p class="muted" style="margin:6px 0 4px"><b>শিক্ষক:</b> ${esc(p.preparedBy||'শিক্ষকের নাম দেওয়া হয়নি')}</p>
+  <p class="muted" style="margin:0">${esc(p.school||'ধূমঘাট আদর্শ মাধ্যমিক বিদ্যালয়')} · ${bn(p.students.length)} জন শিক্ষার্থী · ${bn(p.subjects.length)}টি বিষয়</p>
+  <div class="actions"><button class="btn" onclick="openEntryWithPin('${p.id}')">নম্বর এন্ট্রি</button>${p.entryMode==='manual'?`<button class="btn light" onclick="openStudentSetupWithPin('${p.id}')">শিক্ষার্থীর তথ্য</button>`:''}<button class="btn light" onclick="preview('${p.id}')">ফলাফল প্রিভিউ</button></div>
+</div>`).join('');}
+function manage(){
+  document.getElementById('manage').innerHTML = db.projects.length ? db.projects.map(p => {
+    let teacherText = p.preparedBy ? esc(p.preparedBy) : 'শিক্ষকের নাম দেওয়া হয়নি';
+    let pinBadge = (p.pin && /^[0-9]{4}$/.test(String(p.pin))) ? ' <span class="muted">· পিন সুরক্ষিত</span>' : '';
+    return `<div class="card" style="margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <div>
+        <b>${esc(p.title)}</b>${pinBadge}
+        <div class="muted" style="margin-top:3px"><b>শিক্ষক:</b> ${teacherText}</div>
+      </div>
+      <button class="btn red" onclick="del('${p.id}')">মুছুন</button>
+    </div>`;
+  }).join('') : 'কোনো পরীক্ষা তৈরি করা হয়নি।';
+}
+function finalizeDeleteProject(id){
+  let p = db.projects.find(x=>x.id===id);
+  if(!p) return;
+  if(confirm(`“${p.title}” মুছে ফেলবেন?`)){
+    db.projects = db.projects.filter(x=>x.id!==id);
+    delete unlockedPins[id];
+    save();
+    manage();
+    render();
+    toast('পরীক্ষাটি মুছে ফেলা হয়েছে।');
+  }
+}
+function del(id){
+  let p = db.projects.find(x=>x.id===id);
+  if(!p) return;
+  if(p.pin && /^[0-9]{4}$/.test(String(p.pin))){
+    document.getElementById('modalroot').innerHTML = `<div class="modal"><div class="modalbox" style="max-width:420px">
+      <h3>মুছতে পিন নম্বর দিন</h3>
+      <p class="muted"><b>${esc(p.title)}</b>${p.preparedBy?'<br>শিক্ষক: <b>'+esc(p.preparedBy)+'</b>':''}</p>
+      <p class="muted">এই পরীক্ষায় পিন দেওয়া আছে। মুছে ফেলতে ৪ ডিজিটের পিন নম্বর দিন।</p>
+      <label>৪ ডিজিটের পিন নম্বর</label>
+      <input id="delPinInput" type="password" inputmode="numeric" maxlength="4" placeholder="৪ ডিজিটের পিন লিখুন" oninput="this.value=en(this.value).replace(/[^0-9]/g,'').slice(0,4)" onkeydown="if(event.key==='Enter')submitDeletePin('${p.id}')">
+      <div id="delPinErr" class="warnbox hidden">ভুল পিন নম্বর! সঠিক ৪ ডিজিটের পিন দিন।</div>
+      <div class="actions">
+        <button class="btn red" onclick="submitDeletePin('${p.id}')">পিন যাচাই করে মুছুন</button>
+        <button class="btn light" onclick="closeModal()">বাতিল</button>
+      </div>
+    </div></div>`;
+    setTimeout(()=>{let el=document.getElementById('delPinInput');if(el)el.focus();},50);
+  }else{
+    finalizeDeleteProject(id);
+  }
+}
+function submitDeletePin(id){
+  let p = db.projects.find(x=>x.id===id);
+  let entered = en(document.getElementById('delPinInput').value).trim();
+  if(!p || entered !== String(p.pin)){
+    document.getElementById('delPinErr').classList.remove('hidden');
+    return;
+  }
+  closeModal();
+  finalizeDeleteProject(id);
+}
+function backup(){download(JSON.stringify({...db,brandConfig:brand},null,2),'বিদ্যালয়ের_ফলাফল_ব্যাকআপ.json','application/json')}function download(t,n,m){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:m}));a.download=n;a.click()}
+function restore(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);if(!Array.isArray(d.projects))throw 0;if(confirm('ব্যাকআপের পরীক্ষাগুলো বর্তমান তালিকায় যোগ করবেন?')){db.projects=[...d.projects,...db.projects];if(d.brandConfig){brand={...brand,...d.brandConfig};saveBrand();}save();manage();render();toast('ব্যাকআপ পুনরুদ্ধার হয়েছে।')}}catch{alert('সঠিক ব্যাকআপ ফাইল নয়।')}};r.readAsText(f)}
+
+home();
+</script></body></html>
